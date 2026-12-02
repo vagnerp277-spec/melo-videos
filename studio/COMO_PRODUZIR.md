@@ -40,3 +40,9 @@
 - Spec JSON com "slides" [{html, center?}] usando as classes de carrossel.html (kicker, h1, h2, p, g, r, hl, big, card, list/item, cta, small). 6–8 slides: capa com gancho, 1 ideia por slide, último slide com CTA + aviso de sorteio/lance e taxa de administração.
 - `python3 render_carrossel.py spec.json pasta prefixo` gera JPEGs 1080x1350 (4:5). Salve em carrosseis/AAAAMMDD_tema_NN.jpg e o spec em studio/specs/.
 - Acrescente em fila_carrossel.json: {data, tema, imagens:[caminhos relativos], legenda (gancho + CTA + mesmo rodapé)}.
+
+## Narração com a voz do Vagner (ElevenLabs)
+- Todos os Reels levam narração com a voz clonada "Vagner MELO": `python3 studio/narrar.py video.mp4 "texto" video_final.mp4` (usa ELEVENLABS_API_KEY do ambiente; precisa de acesso a api.elevenlabs.io).
+- O texto da narração acompanha o que aparece na tela, em linguagem falada e natural, 1ª pessoa ("Aqui é o Vagner…" só no fim, nunca no começo — o começo é o gancho). Ritmo ~2,3 palavras por segundo: para 23 s, ~50 palavras.
+- Termine com o CTA falado ("Comenta CONSÓRCIO que eu te mando uma simulação grátis"). Os avisos legais ficam na tela, não precisam ser falados.
+- Se a API falhar (sem chave, sem créditos, erro), publique o vídeo SEM narração e avise o Vagner no resumo.
