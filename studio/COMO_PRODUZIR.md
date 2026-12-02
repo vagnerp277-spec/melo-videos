@@ -64,3 +64,9 @@
 - Objetos prontos em studio/3d/props.js (PROPS): carta, carta_carro, casa, predio, casa_predio, na_planta, terreno, construir, reforma, quitar, chacara, carro, moto, caminhao, cofrinho, aviao, calendario, moedas, dinheiro, sorteio, ok, nao, trofeu. Para um tema novo, crie um objeto novo em props.js com os helpers (box, mesh, materiais GOLD/CREAM/GREEN…), mantendo o estilo (formas arredondadas, cores da marca, cabe no pedestal).
 - Prévia (sem gastar tempo de render): `cd studio/3d && python3 produzir_3d.py ../specs/SPEC.json /tmp/x.mp4 --frames 2,10,20,30` → olhe os JPGs (título, legenda e objeto sem se sobrepor; aviso legal legível no fim). A voz é gerada nessa 1ª chamada e reaproveitada depois (arquivos /tmp/x_voz.mp3 e /tmp/x_words.json).
 - Vídeo final: `python3 produzir_3d.py ../specs/SPEC.json /tmp/x.mp4 SEED` (≈5 min para 35 s) e depois copie para a raiz como video_AAAAMMDD_tema.mp4. Precisa de google-chrome + playwright (WebGL por software, já configurado no script).
+
+## Fotos do Vagner (studio/fotos)
+- vagner_mesa_sorrindo, vagner_parede_madeira, vagner_notebook_loja, vagner_notebook_close, vagner_mesa_serio (1080 px de largura).
+- Carrossel: um slide com {"photo":"fotos/ARQUIVO.jpg","pos":"center 12%","html":...} vira slide de foto (fundo da foto, degradê verde embaixo, logo clara). Use na capa e no último slide (CTA) — rosto real aumenta confiança. Exemplo: specs/carrossel_13salario.json.
+- O degradê cobre o cordão/crachá; mantenha o texto na parte de baixo.
+- Colaboradores: em fila_carrossel.json, "colaboradores": ["usuario1","usuario2"] (até 3, sem @) envia convite de coautoria.
