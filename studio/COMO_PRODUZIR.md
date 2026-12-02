@@ -22,6 +22,7 @@
 ## Publicação
 - Vídeos ficam na raiz do repositório e são servidos em https://vagnerp277-spec.github.io/melo-videos/<arquivo>.
 - fila.json = lista {data, arquivo, legenda, tema}. A tarefa diária das 7h publica o item com a data de hoje.
+- Ao produzir uma nova semana, comece no dia seguinte à ÚLTIMA data que já está em fila.json (nunca repita uma data).
 
 ## TikTok (postagem manual pelo Vagner)
 - Cada item da fila.json tem "legenda_tiktok": curta (1 linha + 5 hashtags), gancho direto, sem rodapé longo; inclua "(exemplo ilustrativo)" quando houver números.
