@@ -70,3 +70,14 @@
 - Carrossel: um slide com {"photo":"fotos/ARQUIVO.jpg","pos":"center 12%","html":...} vira slide de foto (fundo da foto, degradê verde embaixo, logo clara). Use na capa e no último slide (CTA) — rosto real aumenta confiança. Exemplo: specs/carrossel_13salario.json.
 - Mantenha o texto na parte de baixo (degradê verde). Crachá e loja Magalu podem aparecer.
 - Colaboradores: NUNCA adicionar por conta própria. Só quando o Vagner aprovar para aquele post específico (ele decide antes de cada postagem). Formato em fila_carrossel.json: "colaboradores": ["usuario"] (até 3, sem @). Na produção semanal, pergunte no resumo se ele quer convidar alguém.
+
+## Estratégia (doc de 02/12: https://claude.ai/artifact/EN5wgDPu85gEsrf5x2HbX8)
+- Meta principal: conversas no WhatsApp vindas do Instagram (não curtidas). Todo post termina com UMA palavra para comentar (CASA, MOTO, LANCE, TROCA, 13, QUERO, META, FESTA, AGRO, número…).
+- 5 pilares por semana (9 posts): Educação 3, Desejo 2 (inclui os 2 Reels 3D), Autoridade 2, Comercial 1, Conexão 1.
+- Seu rosto em ≥ 2 posts/semana: capas de carrossel com studio/fotos e os "Vagner grava" (mandar roteiro de 30 s no resumo de domingo).
+- Segmentos: casal que paga aluguel; 1º carro/moto para trabalhar; troca de carro; produtor rural/caminhoneiro; família com evento/viagem; investidor local. Não usar a mesma mensagem para todos.
+- Gancho no 1º segundo com número ou erro comum; Reels de 20–35 s; legenda animada.
+- Série recorrente "O que o vendedor não te conta" (transparência). Nunca prometer prazo, contemplação, aprovação de crédito, "melhor taxa" sem prova, nem "últimas vagas" falso.
+- Nada de trechos de vídeo de terceiros/famosos.
+- COMERCIAL (valores reais): só com a tabela vigente enviada pelo Vagner (studio/tabela_cartas.md, se existir). NUNCA colocar comercial direto na fila: produzir, mandar ao Vagner e só acrescentar à fila depois do "pode postar" dele. Sem tabela: trocar por um post educativo e avisar no resumo.
+- Calendário do mês em studio/calendario_AAAA-MM.md (dezembro já pronto).
