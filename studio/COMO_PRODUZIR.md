@@ -52,3 +52,15 @@
 - Configuração da voz: stability 0.32, style 0.45, speed 1.12 (já nos scripts).
 - Escrever o texto como fala de conversa: "Primeiro, ... Segundo, ..." em vez de "Um: ... Dois: ...".
 - Evitar frases curtas demais e muitos pontos finais; usar vírgulas e expressões como "olha só", "presta atenção", "e aí".
+
+## Reels 3D (2 por semana: quarta e sábado)
+- Dos 7 Reels da semana, os que caem na QUARTA e no SÁBADO são em 3D (pasta studio/3d). Os outros 5 seguem o motor 2D com narração.
+- Formato que funciona: lista numerada ("7 jeitos de usar a carta de imóvel", "5 coisas que dá pra comprar com consórcio", "3 tipos de lance"), 1 objeto 3D por item, em cima do pedestal dourado, com legenda karaokê. Exemplo pronto: studio/specs/3d_carta_imovel_7_jeitos.json.
+- Spec: {"segs":[{"obj", "html", "fala", "cta"?, "disc"?}]}.
+  - 1ª cena = gancho (obj "carta" ou "carta_carro"; html com <div class='kick'>…</div><div class='h'>…<b>destaque</b></div>).
+  - Itens: html "<div class='num'>N</div><div class='h'>Título<br><b>destaque</b></div>" (no máx. 2 linhas curtas de título).
+  - Última cena: pergunta + "cta" (ex.: "Comenta o número") + "disc" com o aviso legal (sorteio/lance, taxa de administração, regras do grupo/análise de crédito).
+  - "fala" é o trecho narrado daquela cena (falado e natural: "Primeiro, …", "E sétimo, …"). A cena troca quando a fala dela começa. Total ideal 25–40 s.
+- Objetos prontos em studio/3d/props.js (PROPS): carta, carta_carro, casa, predio, casa_predio, na_planta, terreno, construir, reforma, quitar, chacara, carro, moto, caminhao, cofrinho, aviao, calendario, moedas, dinheiro, sorteio, ok, nao, trofeu. Para um tema novo, crie um objeto novo em props.js com os helpers (box, mesh, materiais GOLD/CREAM/GREEN…), mantendo o estilo (formas arredondadas, cores da marca, cabe no pedestal).
+- Prévia (sem gastar tempo de render): `cd studio/3d && python3 produzir_3d.py ../specs/SPEC.json /tmp/x.mp4 --frames 2,10,20,30` → olhe os JPGs (título, legenda e objeto sem se sobrepor; aviso legal legível no fim). A voz é gerada nessa 1ª chamada e reaproveitada depois (arquivos /tmp/x_voz.mp3 e /tmp/x_words.json).
+- Vídeo final: `python3 produzir_3d.py ../specs/SPEC.json /tmp/x.mp4 SEED` (≈5 min para 35 s) e depois copie para a raiz como video_AAAAMMDD_tema.mp4. Precisa de google-chrome + playwright (WebGL por software, já configurado no script).

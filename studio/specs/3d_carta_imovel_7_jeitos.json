@@ -1,0 +1,51 @@
+{
+ "segs": [
+  {
+   "obj": "carta",
+   "html": "<div class='kick'>Carta de imóvel</div><div class='h'>Contemplou?<br>Ela não serve<br>só pra <b>casa pronta</b></div>",
+   "fala": "Contemplou a carta de imóvel? Então presta atenção, porque ela não serve só pra comprar casa pronta não! Olha só sete jeitos de usar."
+  },
+  {
+   "obj": "casa_predio",
+   "html": "<div class='num'>1</div><div class='h'>Casa ou apê<br><b>pronto</b></div>",
+   "fala": "Primeiro, comprar casa ou apartamento pronto."
+  },
+  {
+   "obj": "na_planta",
+   "html": "<div class='num'>2</div><div class='h'>Imóvel<br><b>na planta</b></div>",
+   "fala": "Segundo, imóvel na planta."
+  },
+  {
+   "obj": "terreno",
+   "html": "<div class='num'>3</div><div class='h'>Comprar um<br><b>terreno</b></div>",
+   "fala": "Terceiro, comprar um terreno."
+  },
+  {
+   "obj": "construir",
+   "html": "<div class='num'>4</div><div class='h'>Construir<br><b>do zero</b></div>",
+   "fala": "Quarto, construir do zero, no seu terreno."
+  },
+  {
+   "obj": "reforma",
+   "html": "<div class='num'>5</div><div class='h'>Reformar ou<br><b>ampliar</b></div>",
+   "fala": "Quinto, reformar ou ampliar a casa que você já tem."
+  },
+  {
+   "obj": "quitar",
+   "html": "<div class='num'>6</div><div class='h'>Quitar<br><b>financiamento</b></div>",
+   "fala": "Sexto, quitar aquele financiamento e se livrar dos juros."
+  },
+  {
+   "obj": "chacara",
+   "html": "<div class='num'>7</div><div class='h'>Chácara<br>ou <b>sítio</b></div>",
+   "fala": "E sétimo, comprar uma chácara ou um sítio!"
+  },
+  {
+   "obj": "carta",
+   "html": "<div class='h'>Qual desses<br>é o <b>seu</b>?</div>",
+   "fala": "E aí, qual desses é o seu? Comenta o número aqui embaixo, que eu te explico como funciona!",
+   "cta": "Comenta o número",
+   "disc": "Uso da carta conforme regras do grupo e análise de crédito. Contemplação por sorteio ou lance. Há taxa de administração."
+  }
+ ]
+}

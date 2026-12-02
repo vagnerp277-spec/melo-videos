@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#06140f}
+body{font-family:Montserrat,sans-serif;color:#F5EFE4}
+#bg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 58%,#1c4a37 0%,#0e2a1f 45%,#061109 100%)}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(206,155,58,.05) 2px,transparent 2px),linear-gradient(90deg,rgba(206,155,58,.05) 2px,transparent 2px);background-size:90px 90px;mask-image:radial-gradient(ellipse at 50% 60%,#000 30%,transparent 75%)}
+canvas{position:absolute;inset:0}
+#logo{position:absolute;top:110px;left:50%;width:360px;margin-left:-180px;opacity:.95}
+#bar{position:absolute;top:70px;left:110px;right:110px;height:7px;border-radius:4px;background:rgba(245,239,228,.12)}#bar i{display:block;height:100%;width:0;background:#CE9B3A;border-radius:4px}
+#head{position:absolute;top:330px;left:90px;right:90px;text-align:center}
+.kick{font-weight:800;font-size:40px;letter-spacing:6px;color:#E3B55A;text-transform:uppercase;margin-bottom:22px}
+.h{font-family:Lora,serif;font-weight:700;font-size:92px;line-height:1.08}
+.h b{color:#E3B55A}
+.num{display:inline-flex;align-items:center;justify-content:center;width:120px;height:120px;border-radius:50%;background:#CE9B3A;color:#0e2a1f;font-weight:900;font-size:66px;margin-bottom:26px;box-shadow:0 0 0 10px rgba(206,155,58,.2)}
+#cap{position:absolute;left:60px;right:60px;top:735px;text-align:center;font-weight:800;font-size:52px;white-space:nowrap;line-height:1.25;text-shadow:0 4px 18px rgba(0,0,0,.6)}
+#cap span{opacity:.6;background:rgba(6,17,12,.55);padding:2px 10px;border-radius:12px;-webkit-box-decoration-break:clone}#cap span.on{opacity:1;color:#E3B55A}#cap span.done{opacity:1}
+#cta{position:absolute;top:1330px;left:0;right:0;text-align:center}
+#cta div{display:inline-block;font-weight:900;font-size:66px;background:#CE9B3A;color:#0e2a1f;padding:28px 54px;border-radius:28px}
+#disc{position:absolute;bottom:250px;left:90px;right:90px;text-align:center;font-size:27px;color:rgba(245,239,228,.85);line-height:1.4;background:rgba(10,30,22,.82);padding:18px 26px;border-radius:18px}
+</style></head><body>
+<div id="bg"></div><div id="grid"></div>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div id="bar"><i></i></div>
+<img id="logo" src="logo_light.png">
+<div id="head"></div>
+<div id="cta"></div>
+<div id="cap"></div>
+<div id="disc"></div>
+<script type="module">
+import * as THREE from './three.js';
+import {PROPS,mesh,coin,GOLD,DGREEN} from './props.js';
+import {RoomEnvironment} from './env.js';
+const R=new THREE.WebGLRenderer({canvas:document.getElementById('c'),antialias:true,alpha:true,preserveDrawingBuffer:true});
+R.setPixelRatio(1);R.setSize(1080,1920,false);R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;
+R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.15;R.outputColorSpace=THREE.SRGBColorSpace;
+const S=new THREE.Scene();
+const pm=new THREE.PMREMGenerator(R);S.environment=pm.fromScene(new RoomEnvironment(),0.04).texture;S.environmentIntensity=0.55;
+const cam=new THREE.PerspectiveCamera(30,1080/1920,0.1,100);
+S.add(new THREE.HemisphereLight(0xfff4e0,0x0e2a1f,0.9));
+const key=new THREE.DirectionalLight(0xffe2b0,2.4);key.position.set(5,9,6);key.castShadow=true;key.shadow.mapSize.set(2048,2048);
+Object.assign(key.shadow.camera,{left:-6,right:6,top:6,bottom:-6});key.shadow.radius=6;S.add(key);
+const rim=new THREE.DirectionalLight(0x5fe0a0,1.4);rim.position.set(-6,4,-5);S.add(rim);
+const ped=new THREE.Group();ped.add(mesh(new THREE.CylinderGeometry(2.6,2.75,.5,96),DGREEN,0,-.25,0));
+const ring=mesh(new THREE.TorusGeometry(2.62,.06,16,128),GOLD,0,0,0);ring.rotation.x=Math.PI/2;ped.add(ring);S.add(ped);
+let groups=[];
+// moedas orbitando
+const orb=new THREE.Group();for(let i=0;i<10;i++){const c=coin(0);c.scale.setScalar(.55);c.userData.a=i/10*Math.PI*2;c.userData.r=3.1+(i%3)*.35;c.userData.y=.6+(i%4)*.55;orb.add(c)}S.add(orb);
+
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));const eOut=x=>1-Math.pow(1-x,3);const eBack=x=>{const c=1.7,c3=c+1;return 1+c3*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+let SPEC,WORDS,TOTAL;
+window.setup=(spec,words)=>{SPEC=spec;WORDS=words;TOTAL=spec.total;
+ groups=spec.segs.map(sg=>{const f=PROPS[sg.obj];if(!f)throw new Error('obj desconhecido: '+sg.obj);const g=f();g.visible=false;S.add(g);return g});
+ let g=0,n=0,len=0;WORDS.forEach((w,k)=>{if(n>=4||len+w.w.length>24){g++;n=0;len=0;}w.g=g;n++;len+=w.w.length+1;if(/[.,!?]$/.test(w.w)){g++;n=0;len=0;}});};
+function segAt(t){let k=0;SPEC.segs.forEach((s,i)=>{if(t>=s.t)k=i});return k}
+window.setTime=(t)=>{
+ document.querySelector('#bar i').style.width=(clamp(t/TOTAL)*100)+'%';
+ const k=segAt(t),seg=SPEC.segs[k],lt=t-seg.t,next=SPEC.segs[k+1],dur=(next?next.t:TOTAL)-seg.t;
+ groups.forEach((g,i)=>g.visible=(i===k));
+ const g=groups[k];const pin=eBack(clamp(lt/.55)),pout=next?clamp((lt-(dur-.25))/.25):0;
+ g.scale.setScalar(Math.max(.001,pin*(1-pout)));const u=g.userData;g.rotation.y=-.5+lt*.35+(u.float?Math.sin(lt*1.2)*.25:0);
+ g.position.y=u.float?Math.sin(t*2)*.08:0;
+ if(u.badge){if(u.by===undefined)u.by=u.badge.position.y;u.badge.rotation.y=-g.rotation.y+Math.sin(t*2)*.2;u.badge.position.y=u.by+Math.sin(t*2.4)*.1}
+ if(u.spin){u.spin.rotation.y=t*3;u.spin.rotation.x=Math.sin(t*2)*.4}
+ if(u.dropCoin){u.dropCoin.position.y=2.5-((lt*.9)%1)*.5}
+ orb.children.forEach(c=>{const a=c.userData.a+t*.5;c.position.set(Math.cos(a)*c.userData.r,c.userData.y+Math.sin(t*1.5+c.userData.a)*.15,Math.sin(a)*c.userData.r);c.rotation.x=t*2+c.userData.a;c.rotation.z=t});
+ ped.rotation.y=t*.2;
+ const ca=Math.sin(t*.35)*.25;cam.position.set(Math.sin(ca)*15,5.4,Math.cos(ca)*15);cam.lookAt(0,2.05,0);
+ R.render(S,cam);
+ // texto
+ const hd=document.getElementById('head');if(hd.dataset.k!=k){hd.dataset.k=k;hd.innerHTML=seg.html;}
+ const hp=eOut(clamp(lt/.4));hd.style.opacity=hp*(1-pout);hd.style.transform=`translateY(${(1-hp)*50}px)`;
+ const cta=document.getElementById('cta');cta.innerHTML=seg.cta?`<div>${seg.cta}</div>`:'';cta.style.transform=`scale(${seg.cta?eBack(clamp(lt/.5)):1})`;
+ document.getElementById('disc').innerHTML=seg.disc||'';
+ // legenda karaokê: frases curtas
+ let i=WORDS.findIndex(w=>w.e>t);if(i<0)i=WORDS.length-1;const win=WORDS.filter(w=>w.g===WORDS[i].g);const st=WORDS.indexOf(win[0]);
+ const cap=document.getElementById('cap');const visible=t>=WORDS[0].s-.1&&t<=WORDS[WORDS.length-1].e+.4;
+ cap.innerHTML=visible?win.map(w=>`<span class="${t>=w.s&&t<w.e?'on':(t>=w.e?'done':'')}">${w.w}</span>`).join(' '):'';
+};
+window.ready=true;
+</script></body></html>
