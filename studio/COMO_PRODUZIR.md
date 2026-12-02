@@ -42,7 +42,7 @@
 - Acrescente em fila_carrossel.json: {data, tema, imagens:[caminhos relativos], legenda (gancho + CTA + mesmo rodapé)}.
 
 ## Narração com a voz do Vagner (ElevenLabs)
-- Todos os Reels levam narração com a voz clonada "Vagner MELO": `python3 studio/narrar.py video.mp4 "texto" video_final.mp4` (usa ELEVENLABS_API_KEY do ambiente; precisa de acesso a api.elevenlabs.io).
-- O texto da narração acompanha o que aparece na tela, em linguagem falada e natural, 1ª pessoa ("Aqui é o Vagner…" só no fim, nunca no começo — o começo é o gancho). Ritmo ~2,3 palavras por segundo: para 23 s, ~50 palavras.
+- Todos os Reels levam narração com a voz clonada "Vagner MELO": `python3 studio/narrar.py video.mp4 "texto" video_final.mp4` (precisa de acesso a api.elevenlabs.io). A chave fica no repositório PRIVADO vagnerp277-spec/melo-config, arquivo elevenlabs.txt: anexe com add_repo (access read), clone e rode `export ELEVENLABS_API_KEY=$(tr -d ' \n\r' < CAMINHO/melo-config/elevenlabs.txt)`. NUNCA imprima, copie para este repositório público, ou mostre a chave.
+- O texto da narração acompanha o que aparece na tela, em linguagem falada e natural, 1ª pessoa ("Aqui é o Vagner…" só no fim, nunca no começo — o começo é o gancho). Ritmo ~2,3 palavras por segundo: para 23 s, ~50 palavras. Melhor ainda: gere a narração ANTES de renderizar, meça a duração e ajuste as durações das cenas do spec para cada trecho falado cair na cena certa (o vídeo não deve ficar parado no final).
 - Termine com o CTA falado ("Comenta CONSÓRCIO que eu te mando uma simulação grátis"). Os avisos legais ficam na tela, não precisam ser falados.
 - Se a API falhar (sem chave, sem créditos, erro), publique o vídeo SEM narração e avise o Vagner no resumo.
