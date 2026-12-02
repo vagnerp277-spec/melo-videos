@@ -26,3 +26,17 @@
 ## TikTok (postagem manual pelo Vagner)
 - Cada item da fila.json tem "legenda_tiktok": curta (1 linha + 5 hashtags), gancho direto, sem rodapé longo; inclua "(exemplo ilustrativo)" quando houver números.
 - No TikTok ele adiciona uma música em alta pelo app. Os vídeos já têm trilha própria; ele pode baixar o volume dela.
+
+## Checklist de gancho (aplicar em TODO roteiro antes de renderizar)
+- Leia o roteiro como alguém que nunca viu o perfil: nos 2 primeiros segundos fica claro POR QUE vale assistir? Se não, corte ou reescreva o começo.
+- A 1ª tela tem no máximo ~8 palavras grandes e uma promessa concreta (número, erro, mentira, dinheiro, tempo).
+- Nada de logo/apresentação antes do gancho. Uma ideia por cena. CTA de comentário no fim.
+
+## Versões dos campeões
+- Toda semana, olhe os Reels dos últimos 30 dias: o de maior alcance (ou maior tempo médio assistido) ganha 1 versão nova na semana, com o mesmo tema e um gancho/abertura diferente (outro ângulo, outra pergunta, outro número). Nunca repita o mesmo texto.
+
+## Carrosséis (2 por semana, terça e quinta às 12h)
+- Formato que mais performou na conta ("5 fatos sobre consórcio" teve o maior alcance).
+- Spec JSON com "slides" [{html, center?}] usando as classes de carrossel.html (kicker, h1, h2, p, g, r, hl, big, card, list/item, cta, small). 6–8 slides: capa com gancho, 1 ideia por slide, último slide com CTA + aviso de sorteio/lance e taxa de administração.
+- `python3 render_carrossel.py spec.json pasta prefixo` gera JPEGs 1080x1350 (4:5). Salve em carrosseis/AAAAMMDD_tema_NN.jpg e o spec em studio/specs/.
+- Acrescente em fila_carrossel.json: {data, tema, imagens:[caminhos relativos], legenda (gancho + CTA + mesmo rodapé)}.
