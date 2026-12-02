@@ -10,7 +10,7 @@
 - 0–3 s: gancho forte (pílula "PARE AGORA"/"VOCÊ SABIA" + título grande). 67–93% pulavam nos 3 s iniciais.
 - Fim: CTA de comentário ("Comenta CONSÓRCIO/LANCE/EU/o número") — a conta tinha zero comentários.
 - Sempre o aviso: contemplação por sorteio ou lance; há taxa de administração. Números = "exemplo ilustrativo".
-- Não usar marca/logo Magalu no vídeo; não prometer contemplação garantida.
+- Não colocar o logo Magalu como arte gráfica nos vídeos/slides (a identidade é MELO). Fotos reais do Vagner com crachá/cordão Magalu ou dentro da loja Magazine Luiza estão LIBERADAS (aprovado pelo Vagner em 02/12). Não prometer contemplação garantida.
 
 ## Como renderizar
 - Spec JSON com "disc" e "scenes" (dur + html usando classes de engine.html: kicker, h1, h2, p, hl, g, pill bad/good + ic, cta, list/item + n, mark, big, small; data-at = segundo de entrada, data-a = up|pop|left|zoom, data-hl, data-strike, data-pulse).
@@ -68,5 +68,5 @@
 ## Fotos do Vagner (studio/fotos)
 - vagner_mesa_sorrindo, vagner_parede_madeira, vagner_notebook_loja, vagner_notebook_close, vagner_mesa_serio (1080 px de largura).
 - Carrossel: um slide com {"photo":"fotos/ARQUIVO.jpg","pos":"center 12%","html":...} vira slide de foto (fundo da foto, degradê verde embaixo, logo clara). Use na capa e no último slide (CTA) — rosto real aumenta confiança. Exemplo: specs/carrossel_13salario.json.
-- O degradê cobre o cordão/crachá; mantenha o texto na parte de baixo.
+- Mantenha o texto na parte de baixo (degradê verde). Crachá e loja Magalu podem aparecer.
 - Colaboradores: em fila_carrossel.json, "colaboradores": ["usuario1","usuario2"] (até 3, sem @) envia convite de coautoria.
