@@ -1,0 +1,8 @@
+{"disc":"Exemplo ilustrativo: financiamento a 1,99% a.m. e consórcio com taxa de administração de 18%. Valores variam conforme o plano.",
+"scenes":[
+{"dur":3.4,"html":"<div class='el pill bad' data-at='0' data-a='pop'><span class='ic'>!</span>FAZ ESSA CONTA</div><div class='el h1' data-at='0.35'>R$ 50 mil: <span class='hl' data-hl='1'>financiar</span> ou consórcio?</div>"},
+{"dur":5.6,"html":"<div class='el kicker' data-at='0'>Financiamento · 60x</div><div class='el big' data-at='0.3' data-a='zoom'>R$ 1.435<span style='font-size:50px'>/mês</span></div><div class='el p' data-at='1.4'>No final você paga cerca de</div><div class='el h1' data-at='2' data-a='pop' style='color:#B3412F'>R$ 86 mil</div>"},
+{"dur":5.6,"html":"<div class='el kicker' data-at='0'>Consórcio · 60x</div><div class='el big' data-at='0.3' data-a='zoom'>R$ 983<span style='font-size:50px'>/mês</span></div><div class='el p' data-at='1.4'>No final você paga cerca de</div><div class='el h1' data-at='2' data-a='pop' style='color:#A87A22'>R$ 59 mil</div>"},
+{"dur":5.2,"html":"<div class='el h2' data-at='0'>Diferença de</div><div class='el cta' data-at='0.5' data-a='pop' style='font-size:110px'>R$ 27 mil</div><div class='el p' data-at='1.4'>A troca: no financiamento você leva <b class='g'>na hora</b>. No consórcio, <b class='g'>planeja</b> e recebe por sorteio ou lance.</div>"},
+{"dur":4.6,"html":"<img class='el mark' src='logo_mark.png' data-at='0' data-a='pop'><div class='el h2' data-at='0.2'>Quer essa conta com o <span class='g'>seu</span> valor?</div><div class='el cta' data-at='0.7' data-a='pop' data-pulse>Comenta “CONSÓRCIO”</div><div class='el small' data-at='1.2'>simulação grátis · @consorciomelo</div>"}
+]}

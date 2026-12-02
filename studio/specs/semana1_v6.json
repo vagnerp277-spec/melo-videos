@@ -1,0 +1,8 @@
+{"disc":"Exemplo ilustrativo. Percentual de lance embutido conforme regras do grupo. Há taxa de administração.",
+"scenes":[
+{"dur":3.4,"html":"<div class='el kicker' data-at='0'>Pouca gente conhece</div><div class='el h1' data-at='0.3'>Dar lance <span class='hl' data-hl='1'>sem dinheiro</span> guardado?</div>"},
+{"dur":4.6,"html":"<div class='el pill good' data-at='0' data-a='pop'><span class='ic'>✓</span>LANCE EMBUTIDO</div><div class='el h2' data-at='0.4'>Você usa parte da <span class='g'>própria carta de crédito</span> como lance.</div>"},
+{"dur":6.4,"html":"<div class='el kicker' data-at='0'>Na prática</div><div class='list'><div class='el item' data-at='0.3' data-a='left'><span class='n'>1</span>Carta de crédito R$ 100 mil</div><div class='el item' data-at='1.4' data-a='left'><span class='n'>2</span>Embutido (25%): R$ 25 mil</div><div class='el item' data-at='2.5' data-a='left'><span class='n'>3</span>Você recebe R$ 75 mil</div></div><div class='el p' data-at='3.6'>E <b class='g'>não tirou nada do bolso</b> pro lance.</div>"},
+{"dur":4.6,"html":"<div class='el h2' data-at='0'>Dá pra somar com o seu</div><div class='el cta' data-at='0.5' data-a='pop'>lance livre</div><div class='el p' data-at='1.2'>e aumentar a chance de contemplação.</div>"},
+{"dur":4.4,"html":"<img class='el mark' src='logo_mark.png' data-at='0' data-a='pop'><div class='el h2' data-at='0.2'>Quer saber quanto você <span class='g'>pode embutir</span>?</div><div class='el cta' data-at='0.7' data-a='pop' data-pulse>Comenta “LANCE”</div><div class='el small' data-at='1.2'>@consorciomelo</div>"}
+]}

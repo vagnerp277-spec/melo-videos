@@ -1,0 +1,10 @@
+{"disc":"Contemplação por sorteio ou lance, conforme regras do grupo. Há taxa de administração.",
+"scenes":[
+{"dur":3.4,"html":"<div class='el kicker' data-at='0'>Eu, todo ano:</div><div class='el h1' data-at='0.3'>“Esse ano eu <span class='hl' data-hl='1'>junto</span> e compro à vista”</div>"},
+{"dur":2.6,"html":"<div class='el kicker' data-at='0'>Mês 1</div><div class='el h2' data-at='0.2' data-a='pop'>Guardei R$ 500. Tô focado.</div>"},
+{"dur":2.6,"html":"<div class='el kicker' data-at='0'>Mês 3</div><div class='el h2' data-at='0.2' data-a='pop'>Surgiu um “imprevisto”…</div>"},
+{"dur":2.6,"html":"<div class='el kicker' data-at='0'>Mês 6</div><div class='el h2' data-at='0.2' data-a='pop'>O carro subiu de preço.</div>"},
+{"dur":2.8,"html":"<div class='el kicker' data-at='0'>Mês 12</div><div class='el h1' data-at='0.2' data-a='zoom' style='color:#B3412F'>Começando do zero. De novo.</div>"},
+{"dur":5.2,"html":"<div class='el pill good' data-at='0' data-a='pop'><span class='ic'>✓</span>A SAÍDA</div><div class='el h2' data-at='0.4'>Consórcio é o “guardar dinheiro” que funciona.</div><div class='el p' data-at='1.4'>Parcela todo mês, sem juros, e você ainda pode ser contemplado <b class='g'>antes</b>.</div>"},
+{"dur":4.4,"html":"<img class='el mark' src='logo_mark.png' data-at='0' data-a='pop'><div class='el h2' data-at='0.2'>Se identificou? <span class='g'>Marca aquele amigo.</span></div><div class='el cta' data-at='0.7' data-a='pop' data-pulse>Comenta “EU”</div><div class='el small' data-at='1.2'>@consorciomelo</div>"}
+]}

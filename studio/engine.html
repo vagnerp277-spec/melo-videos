@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:M;src:local("Montserrat")}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#EBE6E0}
+body{font-family:Montserrat,Inter,sans-serif;color:#153427}
+#bg{position:absolute;inset:0;background:radial-gradient(circle at 50% 40%,#F5F1EB 0%,#EBE6E0 55%,#DED6CB 100%)}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.22}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(21,52,39,.045) 2px,transparent 2px),linear-gradient(90deg,rgba(21,52,39,.045) 2px,transparent 2px);background-size:90px 90px}
+.scene{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 110px 260px;text-align:center;gap:44px}
+.el{will-change:transform,opacity}
+.kicker{font-weight:800;font-size:44px;letter-spacing:6px;text-transform:uppercase;color:#B8862F}
+.h1{font-family:Lora,serif;font-weight:700;font-size:116px;line-height:1.05;letter-spacing:-1px}
+.h2{font-family:Lora,serif;font-weight:700;font-size:86px;line-height:1.12}
+.p{font-weight:600;font-size:54px;line-height:1.32;color:#2c4a3d}
+.hl{color:#F5F1EB;background:#153427;padding:0 18px;border-radius:14px;display:inline-block;transform-origin:left}
+.g{color:#A87A22}
+.pill{display:inline-flex;align-items:center;gap:22px;font-weight:900;font-size:50px;padding:20px 40px;border-radius:999px;letter-spacing:2px}
+.pill.bad{background:#B3412F;color:#fff}
+.pill.good{background:#153427;color:#F5F1EB}
+.ic{width:62px;height:62px;border-radius:50%;background:#CE9B3A;color:#153427;display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:900}
+.card{background:rgba(255,255,255,.07);border:3px solid rgba(255,255,255,.14);border-radius:40px;padding:46px 54px;width:100%}
+.strike{background:linear-gradient(#B3412F,#B3412F) no-repeat 0 58%/calc(var(--s,0)*100%) 12px;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 8px;opacity:calc(1 - var(--s,0)*0.35)}
+.item{display:flex;align-items:center;gap:30px;text-align:left;background:rgba(255,255,255,.55);border:3px solid rgba(21,52,39,.12);border-radius:30px;padding:26px 36px;width:100%;font-weight:700;font-size:46px;line-height:1.2;white-space:nowrap}
+.item .n{flex:none;width:76px;height:76px;border-radius:50%;background:#153427;color:#F5F1EB;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:40px;border:5px solid #CE9B3A}
+.list{display:flex;flex-direction:column;gap:22px;width:100%}
+.col .lab{font-weight:800;font-size:34px;letter-spacing:3px;text-transform:uppercase;margin-bottom:14px}
+.card.dark{background:#153427;color:#F5F1EB;border-color:#CE9B3A}
+.card.dark .small{color:#d8cdb8}
+.row{display:flex;gap:28px;width:100%;justify-content:center}
+.col{flex:1}
+.big{font-weight:900;font-size:96px;letter-spacing:-2px}
+.small{font-weight:600;font-size:36px;color:#5d6f66;line-height:1.35}
+.cta{font-weight:900;font-size:72px;background:#153427;color:#F5F1EB;padding:30px 56px;border-radius:30px;border-bottom:10px solid #CE9B3A;box-shadow:0 24px 60px rgba(21,52,39,.3)}
+#brand{position:absolute;top:130px;left:50%;width:440px;margin-left:-220px}
+.mark{width:220px}
+#bar{position:absolute;top:80px;left:110px;right:110px;height:8px;border-radius:4px;background:rgba(21,52,39,.12)}
+#bar i{display:block;height:100%;width:0;background:#CE9B3A;border-radius:4px}
+#disc{position:absolute;bottom:300px;left:110px;right:110px;text-align:center;font-size:28px;font-weight:500;color:rgba(21,52,39,.55);line-height:1.4}
+</style></head>
+<body>
+<div id="bg"></div>
+<div class="blob" id="b1" style="width:700px;height:700px;background:#CE9B3A;left:-200px;top:200px"></div>
+<div class="blob" id="b2" style="width:600px;height:600px;background:#D9B877;right:-200px;bottom:300px"></div>
+<div id="grid"></div>
+<div id="bar"><i></i></div>
+<img id="brand" src="logo_full.png">
+<div id="stage"></div>
+<div id="disc"></div>
+<script>
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const eOut=x=>1-Math.pow(1-x,3);
+const eBack=x=>{const c=1.7,c3=c+1;return 1+c3*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+let SC=[],TOTAL=0;
+function build(spec){
+  SC=spec.scenes;let t=0;const st=document.getElementById('stage');
+  SC.forEach((s,i)=>{s.start=t;t+=s.dur;const d=document.createElement('div');d.className='scene';d.innerHTML=s.html;st.appendChild(d);s.node=d;
+    s.els=[...d.querySelectorAll('[data-at]')].map(n=>({n,at:+n.dataset.at,a:n.dataset.a||'up'}));
+    s.strikes=[...d.querySelectorAll('[data-strike]')].map(n=>({n,at:+n.dataset.strike}));
+    s.hls=[...d.querySelectorAll('[data-hl]')].map(n=>({n,at:+n.dataset.hl}));
+  });
+  TOTAL=t;document.getElementById('disc').innerHTML=spec.disc||'';window.TOTAL=TOTAL;
+}
+function setTime(T){
+  document.querySelector('#bar i').style.width=(clamp(T/TOTAL)*100)+'%';
+  document.getElementById('b1').style.transform=`translate(${Math.sin(T*.5)*120}px,${Math.cos(T*.4)*160}px)`;
+  document.getElementById('b2').style.transform=`translate(${Math.cos(T*.45)*140}px,${Math.sin(T*.35)*120}px)`;
+  document.getElementById('grid').style.transform=`translateY(${(T*30)%90}px)`;
+  const last=SC[SC.length-1];
+  document.getElementById('disc').style.opacity=T>=last.start?clamp((T-last.start-0.6)/0.4):0;
+  SC.forEach((s,i)=>{
+    const lt=T-s.start;const isLast=i===SC.length-1;
+    const out=isLast?0:clamp((lt-(s.dur-0.35))/0.35);
+    const vis=lt>=0&&lt<s.dur+(isLast?1:0);
+    s.node.style.display=vis?'flex':'none';if(!vis)return;
+    s.node.style.opacity=1-out;s.node.style.transform=`translateY(${-out*80}px) scale(${1-out*0.04})`;
+    s.els.forEach(e=>{const p=clamp((lt-e.at)/0.5);let tr='',op=eOut(clamp((lt-e.at)/0.3));
+      if(e.a==='up')tr=`translateY(${(1-eOut(p))*90}px)`;
+      else if(e.a==='pop')tr=`scale(${0.4+0.6*eBack(p)})`;
+      else if(e.a==='left')tr=`translateX(${(1-eOut(p))*-160}px)`;
+      else if(e.a==='zoom')tr=`scale(${1.6-0.6*eOut(p)})`;
+      e.n.style.opacity=op;e.n.style.transform=tr;
+      if(e.n.dataset.pulse!==undefined&&p>=1){e.n.style.transform=`scale(${1+0.04*Math.sin((lt-e.at)*6)})`}
+    });
+    s.strikes.forEach(e=>e.n.style.setProperty('--s',eOut(clamp((lt-e.at)/0.35))));
+    s.hls.forEach(e=>{const p=eOut(clamp((lt-e.at)/0.35));e.n.style.backgroundSize='';e.n.style.clipPath=`inset(0 ${(1-p)*100}% 0 0 round 14px)`;});
+  });
+}
+window.build=build;window.setTime=setTime;
+</script></body></html>

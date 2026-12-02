@@ -1,0 +1,9 @@
+{"disc":"Contemplação por sorteio ou lance, conforme regras do grupo. Há taxa de administração.",
+"scenes":[
+{"dur":3.4,"html":"<div class='el kicker' data-at='0'>Todo mundo pergunta</div><div class='el h1' data-at='0.25'>Como eu sou <span class='hl' data-hl='0.9'>contemplado</span> no consórcio?</div>"},
+{"dur":4.2,"html":"<div class='el h2' data-at='0'>Todo mês tem uma</div><div class='el cta' data-at='0.5' data-a='pop'>ASSEMBLEIA</div><div class='el p' data-at='1.2'>E nela existem <b class='g'>2 jeitos</b> de ser contemplado:</div>"},
+{"dur":5.0,"html":"<div class='el pill good' data-at='0' data-a='pop'><span class='ic'>1</span>SORTEIO</div><div class='el h2' data-at='0.4'>Todo participante em dia concorre.</div><div class='el p' data-at='1.4'>Pode ser você já no <b class='g'>primeiro mês</b>.</div>"},
+{"dur":5.4,"html":"<div class='el pill good' data-at='0' data-a='pop'><span class='ic'>2</span>LANCE</div><div class='el h2' data-at='0.4'>Você oferece adiantar parcelas.</div><div class='el p' data-at='1.4'>O <b class='g'>maior lance</b> do mês leva. É o jeito de acelerar a sua conquista.</div>"},
+{"dur":4.6,"html":"<div class='el kicker' data-at='0'>Tipos de lance</div><div class='list'><div class='el item' data-at='0.2' data-a='left'><span class='n'>✓</span>Lance livre</div><div class='el item' data-at='0.5' data-a='left'><span class='n'>✓</span>Lance fixo</div><div class='el item' data-at='0.8' data-a='left'><span class='n'>✓</span>Lance embutido</div></div>"},
+{"dur":4.4,"html":"<img class='el mark' src='logo_mark.png' data-at='0' data-a='pop'><div class='el h2' data-at='0.2'>Quer a melhor <span class='g'>estratégia de lance</span> pra você?</div><div class='el cta' data-at='0.7' data-a='pop' data-pulse>Comenta “LANCE”</div><div class='el small' data-at='1.2'>@consorciomelo</div>"}
+]}
