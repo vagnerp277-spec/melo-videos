@@ -27,16 +27,28 @@ body{font-family:Montserrat,sans-serif;color:#153427;background:#EBE6E0}
 .cta{display:inline-block;font-weight:900;font-size:56px;background:#153427;color:#F5F1EB;padding:28px 48px;border-radius:26px;border-bottom:9px solid #CE9B3A}
 .small{font-weight:500;font-size:28px;color:#5d6f66;line-height:1.4}
 .center{align-items:center;text-align:center}
+.hlg{color:#0e2a1f;background:#E3B55A;padding:0 16px;border-radius:12px}
+#ph{position:absolute;inset:0;background-size:cover;display:none}
+#ph:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,26,18,.55) 0%,rgba(8,26,18,0) 18%,rgba(8,26,18,0) 38%,rgba(10,32,23,.88) 60%,#0b2219 100%)}
+body.photo #ph{display:block}
+body.photo #slide{top:auto;bottom:150px;justify-content:flex-end;gap:30px;color:#F5F1EB}
+body.photo .p{color:#efe8dc}body.photo .kicker{color:#E3B55A}body.photo .small{color:#c9c2b6}
+body.photo #foot{color:#d9d2c5}body.photo #num{color:#E3B55A}
+body.photo .cta{background:#CE9B3A;color:#0e2a1f;border-bottom-color:#8a6420}
+body.photo #dots i{background:rgba(245,239,228,.3)}
 </style></head><body>
 <div id="bg"></div>
 <div class="blob" style="width:600px;height:600px;background:#CE9B3A;left:-200px;top:300px"></div>
 <div class="blob" style="width:500px;height:500px;background:#D9B877;right:-150px;bottom:100px"></div>
 <div id="grid"></div>
-<div id="top"><img src="logo_full.png"><span id="num"></span></div>
+<div id="ph"></div>
+<div id="top"><img id="logo" src="logo_full.png"><span id="num"></span></div>
 <div id="slide"></div>
 <div id="foot"><span>@consorciomelo</span><div id="dots"></div></div>
 <script>
-window.show=(slide,i,n)=>{const s=document.getElementById('slide');s.className=slide.center?'center':'';s.innerHTML=slide.html;
+window.show=(slide,i,n)=>{document.body.className=slide.photo?'photo':'';const ph=document.getElementById('ph');
+if(slide.photo){ph.style.backgroundImage=`url(${slide.photo})`;ph.style.backgroundPosition=slide.pos||'center 15%';}
+document.getElementById('logo').src=slide.photo?'logo_light.png':'logo_full.png';const s=document.getElementById('slide');s.className=slide.center?'center':'';s.innerHTML=slide.html;
 document.getElementById('num').textContent=String(i+1).padStart(2,'0')+'/'+String(n).padStart(2,'0');
 document.getElementById('dots').innerHTML=Array.from({length:n},(_,k)=>`<i class="${k===i?'on':''}"></i>`).join('');}
 </script></body></html>
