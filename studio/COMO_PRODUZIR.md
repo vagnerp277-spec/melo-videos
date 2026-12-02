@@ -69,4 +69,4 @@
 - vagner_mesa_sorrindo, vagner_parede_madeira, vagner_notebook_loja, vagner_notebook_close, vagner_mesa_serio (1080 px de largura).
 - Carrossel: um slide com {"photo":"fotos/ARQUIVO.jpg","pos":"center 12%","html":...} vira slide de foto (fundo da foto, degradê verde embaixo, logo clara). Use na capa e no último slide (CTA) — rosto real aumenta confiança. Exemplo: specs/carrossel_13salario.json.
 - Mantenha o texto na parte de baixo (degradê verde). Crachá e loja Magalu podem aparecer.
-- Colaboradores: em fila_carrossel.json, "colaboradores": ["usuario1","usuario2"] (até 3, sem @) envia convite de coautoria.
+- Colaboradores: NUNCA adicionar por conta própria. Só quando o Vagner aprovar para aquele post específico (ele decide antes de cada postagem). Formato em fila_carrossel.json: "colaboradores": ["usuario"] (até 3, sem @). Na produção semanal, pergunte no resumo se ele quer convidar alguém.
