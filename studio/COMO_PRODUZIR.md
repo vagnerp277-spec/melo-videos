@@ -46,3 +46,8 @@
 - O texto da narração acompanha o que aparece na tela, em linguagem falada e natural, 1ª pessoa ("Aqui é o Vagner…" só no fim, nunca no começo — o começo é o gancho). Ritmo ~2,3 palavras por segundo: para 23 s, ~50 palavras. Melhor ainda: gere a narração ANTES de renderizar, meça a duração e ajuste as durações das cenas do spec para cada trecho falado cair na cena certa (o vídeo não deve ficar parado no final).
 - Termine com o CTA falado ("Comenta CONSÓRCIO que eu te mando uma simulação grátis"). Os avisos legais ficam na tela, não precisam ser falados.
 - Se a API falhar (sem chave, sem créditos, erro), publique o vídeo SEM narração e avise o Vagner no resumo.
+
+## Voz natural (atualizado 02/12)
+- Configuração da voz: stability 0.32, style 0.45, speed 1.12 (já nos scripts).
+- Escrever o texto como fala de conversa: "Primeiro, ... Segundo, ..." em vez de "Um: ... Dois: ...".
+- Evitar frases curtas demais e muitos pontos finais; usar vírgulas e expressões como "olha só", "presta atenção", "e aí".

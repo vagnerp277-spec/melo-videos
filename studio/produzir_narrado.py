@@ -17,7 +17,7 @@ voz = os.path.join(tmp, "voz.mp3")
 req = urllib.request.Request(
     f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}?output_format=mp3_44100_128",
     data=json.dumps({"text": texto, "model_id": "eleven_multilingual_v2",
-                     "voice_settings": {"stability": 0.45, "similarity_boost": 0.85, "style": 0.25, "use_speaker_boost": True}}).encode(),
+                     "voice_settings": {"stability": 0.32, "similarity_boost": 0.85, "style": 0.45, "use_speaker_boost": True, "speed": 1.12}}).encode(),
     headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"], "Content-Type": "application/json"}, method="POST")
 with urllib.request.urlopen(req, timeout=120) as r, open(voz, "wb") as f:
     f.write(r.read())
