@@ -81,3 +81,6 @@
 - Nada de trechos de vídeo de terceiros/famosos.
 - COMERCIAL (valores reais): só com a tabela vigente enviada pelo Vagner (studio/tabela_cartas.md, se existir). NUNCA colocar comercial direto na fila: produzir, mandar ao Vagner e só acrescentar à fila depois do "pode postar" dele. Sem tabela: trocar por um post educativo e avisar no resumo.
 - Calendário do mês em studio/calendario_AAAA-MM.md (dezembro já pronto).
+
+## Como o Vagner se apresenta (02/12)
+- Usar sempre "Especialista em Consórcio Magalu" (nunca "representante") em slides, legendas, roteiros e respostas. Ex.: "Aqui é o Vagner, especialista em Consórcio Magalu em João Pinheiro".
