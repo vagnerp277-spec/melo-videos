@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vagner | Especialista em Consórcio Magalu · João Pinheiro/MG</title>
+<meta name="description" content="Casa, carro, moto e projetos sem juros de financiamento. Simulação grátis com o Vagner, especialista em Consórcio Magalu em João Pinheiro/MG.">
+<meta property="og:title" content="Vagner | Especialista em Consórcio Magalu">
+<meta property="og:description" content="Planejamento, não juros. Simulação grátis pelo WhatsApp.">
+<meta property="og:image" content="vagner_mesa_sorrindo.jpg">
+<link rel="icon" href="logo_mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#153427;--green2:#1d4a37;--gold:#CE9B3A;--gold2:#E3B55A;--goldtxt:#A87A22;--cream:#EBE6E0;--cream2:#F5F1EB;--ink:#153427;--muted:#5d6f66;--red:#B3412F}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,system-ui,sans-serif;color:var(--ink);background:var(--cream2);line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:Lora,Georgia,serif;line-height:1.15}
+.kicker{font-weight:800;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--goldtxt)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:16px;padding:15px 26px;border-radius:14px;text-decoration:none;transition:transform .15s,box-shadow .15s;cursor:pointer;border:0}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:#0e2a1f;box-shadow:0 8px 24px rgba(206,155,58,.35)}
+.btn-ghost{border:2px solid rgba(245,241,235,.5);color:#F5F1EB}
+.btn-green{background:var(--green);color:#F5F1EB;border-bottom:4px solid var(--gold)}
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(21,52,39,.96);backdrop-filter:blur(6px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+header img{height:40px}
+header nav{display:flex;gap:10px;align-items:center}
+header nav a{color:#F5F1EB;text-decoration:none;font-weight:600;font-size:14px;padding:8px 12px;border-radius:10px}
+header nav a.wa{background:var(--gold);color:#0e2a1f}
+/* hero */
+.hero{background:radial-gradient(ellipse at 70% 30%,#1f5040 0%,#153427 45%,#0b2219 100%);color:#F5F1EB;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:64px}
+.badge{display:inline-block;border:1px solid rgba(227,181,90,.6);color:var(--gold2);font-weight:700;font-size:12px;letter-spacing:.15em;text-transform:uppercase;padding:7px 14px;border-radius:99px}
+.hero h1{font-size:clamp(34px,5vw,56px);margin:20px 0 18px}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero p.sub{font-size:18px;color:#d9d2c5;max-width:540px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.photo-card{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35);border:3px solid rgba(206,155,58,.5);aspect-ratio:4/5}
+.photo-card img{width:100%;height:100%;object-fit:cover;object-position:center 15%}
+.photo-card .tag{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(11,34,25,.88);border-radius:18px;padding:16px 18px}
+.photo-card .tag b{font-family:Lora,serif;font-size:22px;display:block}
+.photo-card .tag span{font-size:14px;color:#d9d2c5}
+/* sections */
+section{padding:84px 0}
+.center{text-align:center}
+.sec-title{font-size:clamp(28px,3.6vw,42px);margin:12px 0 14px}
+.lead{color:var(--muted);font-size:17px;max-width:680px}
+.center .lead{margin:0 auto}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
+.about img{width:100%;border-radius:24px;aspect-ratio:4/5;object-fit:cover;object-position:center 20%}
+.about p{margin-top:14px;color:#2c4a3d;font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.card{background:#fff;border:1px solid rgba(21,52,39,.1);border-radius:20px;padding:26px;transition:box-shadow .2s}
+.card:hover{box-shadow:0 14px 34px rgba(21,52,39,.1)}
+.card .n{font-family:Lora,serif;font-size:34px;color:var(--gold);font-weight:700}
+.card h3{font-size:21px;margin:8px 0 8px}
+.card p{color:var(--muted);font-size:15px}
+.dark{background:var(--green);color:#F5F1EB}
+.dark .lead{color:#cfc8bb}
+.dark .kicker{color:var(--gold2)}
+/* campanha */
+.camp{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.offer{background:rgba(255,255,255,.06);border:1px solid rgba(227,181,90,.35);border-radius:22px;padding:26px}
+.offer .t{font-weight:800;letter-spacing:.12em;font-size:12px;color:var(--gold2);text-transform:uppercase}
+.offer .off{font-family:Lora,serif;font-size:40px;font-weight:700;margin:6px 0 2px}
+.offer .off small{font-family:Montserrat;font-size:15px;font-weight:600;color:#cfc8bb}
+.offer .ex{margin-top:14px;padding-top:14px;border-top:1px dashed rgba(227,181,90,.35);font-size:14px;color:#e4ddd0}
+.offer .ex b{color:#fff;font-size:22px;display:block}
+.offer .ex s{color:#9fa9a3}
+.legal{font-size:12px;color:#aab3ad;margin-top:22px;line-height:1.6}
+/* uses */
+.uses{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.use{background:var(--cream);border-radius:18px;padding:20px;font-weight:700}
+.use span{display:block;font-size:28px;margin-bottom:6px}
+.use small{display:block;font-weight:500;color:var(--muted);font-size:13px;margin-top:4px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px;counter-reset:s}
+.step{position:relative;padding:22px;border-radius:18px;background:#fff;border:1px solid rgba(21,52,39,.1)}
+.step:before{counter-increment:s;content:counter(s);display:flex;width:44px;height:44px;border-radius:50%;background:var(--green);color:#F5F1EB;align-items:center;justify-content:center;font-weight:800;border:3px solid var(--gold);margin-bottom:12px}
+.step h3{font-size:19px;margin-bottom:6px}
+.step p{font-size:14px;color:var(--muted)}
+/* store */
+.store{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;margin-top:30px}
+.store img{width:100%;border-radius:22px;aspect-ratio:16/11;object-fit:cover;object-position:center 30%}
+.store .box{background:#fff;border-radius:22px;padding:30px;border:1px solid rgba(21,52,39,.1)}
+.store .box h3{font-size:24px;margin-bottom:10px}
+.store .box p{color:var(--muted);margin-bottom:6px}
+/* form */
+.sim{background:var(--cream)}
+.form{max-width:640px;margin:36px auto 0;background:#fff;border-radius:24px;padding:32px;box-shadow:0 20px 50px rgba(21,52,39,.12);text-align:left}
+.form label{display:block;font-weight:700;font-size:14px;margin:16px 0 8px}
+.form input,.form select{width:100%;padding:14px 16px;border-radius:12px;border:1.5px solid rgba(21,52,39,.2);font:inherit;font-size:16px;background:var(--cream2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid rgba(21,52,39,.2);padding:10px 14px;border-radius:99px;font-weight:600;font-size:14px;cursor:pointer;background:var(--cream2);user-select:none}
+.chip.on{background:var(--green);color:#F5F1EB;border-color:var(--green)}
+.form .btn{width:100%;justify-content:center;margin-top:24px;font-size:17px}
+.form .note{font-size:12px;color:var(--muted);margin-top:12px;text-align:center}
+/* faq */
+.faq{max-width:780px;margin:34px auto 0}
+details{background:#fff;border-radius:16px;padding:18px 22px;margin-bottom:12px;border:1px solid rgba(21,52,39,.1)}
+summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary:after{content:'+';color:var(--goldtxt);font-size:22px;line-height:1}
+details[open] summary:after{content:'−'}
+details p{margin-top:10px;color:var(--muted)}
+footer{background:#0b2219;color:#cfc8bb;padding:46px 0 30px;font-size:14px}
+footer .row{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
+footer img{height:44px;margin-bottom:10px}
+footer a{color:#F5F1EB}
+footer .disc{margin-top:26px;font-size:12px;color:#8c968f;border-top:1px solid rgba(255,255,255,.08);padding-top:18px}
+.float{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.float svg{width:32px;height:32px}
+@media(max-width:860px){
+ .hero .wrap,.about,.store{grid-template-columns:1fr}
+ .hero .wrap{padding-top:36px}
+ .photo-card{max-width:420px;margin:0 auto}
+ .cards,.camp{grid-template-columns:1fr}
+ .uses,.steps{grid-template-columns:1fr 1fr}
+ header nav a.hide-m{display:none}
+ section{padding:60px 0}
+}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+ <a href="#topo"><img src="logo_light.png" alt="MELO Soluções Financeiras & Consórcio"></a>
+ <nav>
+  <a class="hide-m" href="#como-funciona">Como funciona</a>
+  <a class="hide-m" href="https://www.instagram.com/consorciomelo/" target="_blank" rel="noopener">Instagram</a>
+  <a class="wa" data-wa="Oi Vagner, vim pelo site e quero uma simulação" href="#">WhatsApp</a>
+ </nav>
+</div></header>
+
+<section class="hero" id="topo" style="padding:0">
+ <div class="wrap">
+  <div>
+   <span class="badge">Especialista em Consórcio Magalu · João Pinheiro/MG</span>
+   <h1>Conquiste sua casa, seu carro ou sua moto com <em>planejamento</em>, não com juros.</h1>
+   <p class="sub">Eu te ajudo a escolher a carta de crédito que cabe no seu bolso e te acompanho até a contemplação, com a conta clara do começo ao fim.</p>
+   <div class="ctas">
+    <a class="btn btn-gold" data-wa="Oi Vagner, vim pelo site e quero uma simulação" href="#">💬 Falar com o Vagner</a>
+    <a class="btn btn-ghost" href="#como-funciona">Como funciona</a>
+   </div>
+  </div>
+  <div class="photo-card">
+   <img src="vagner_parede_madeira.jpg" alt="Vagner, especialista em Consórcio Magalu">
+   <div class="tag"><b>Vagner Melo</b><span>MELO Soluções Financeiras & Consórcio · Atendimento na loja Magalu de João Pinheiro</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="sobre">
+ <div class="wrap about">
+  <img src="vagner_mesa_sorrindo.jpg" alt="Vagner atendendo na loja Magalu">
+  <div>
+   <span class="kicker">Quem vai te atender</span>
+   <h2 class="sec-title">Atendimento de perto, do primeiro “oi” até a contemplação.</h2>
+   <p>Sou o Vagner, da MELO Soluções Financeiras &amp; Consórcio, especialista em Consórcio Magalu aqui em João Pinheiro. Meu trabalho é entender o que você quer conquistar e montar um plano que caiba na sua realidade.</p>
+   <p>Sem promessa de contemplação e sem letra miúda: eu explico taxa, prazo, sorteio e lance antes de você decidir. E depois de fechar, você continua falando direto comigo.</p>
+  </div>
+ </div>
+</section>
+
+<section class="dark" id="por-que">
+ <div class="wrap center">
+  <span class="kicker">Por que consórcio</span>
+  <h2 class="sec-title">O caminho planejado para conquistar mais pagando menos</h2>
+  <p class="lead">Quem pode planejar costuma pagar bem menos no total do que no financiamento.</p>
+  <div class="cards" style="text-align:left">
+   <div class="card" style="background:rgba(255,255,255,.06);border-color:rgba(227,181,90,.3)"><div class="n">01</div><h3>Sem juros</h3><p style="color:#cfc8bb">O custo é a taxa de administração, diluída nas parcelas, mais o fundo de reserva.</p></div>
+   <div class="card" style="background:rgba(255,255,255,.06);border-color:rgba(227,181,90,.3)"><div class="n">02</div><h3>Sem taxa de adesão</h3><p style="color:#cfc8bb">Você começa a pagar só a primeira parcela do plano escolhido.</p></div>
+   <div class="card" style="background:rgba(255,255,255,.06);border-color:rgba(227,181,90,.3)"><div class="n">03</div><h3>Lance estratégico</h3><p style="color:#cfc8bb">Lance livre, fixo ou embutido para aumentar suas chances, conforme as regras do grupo.</p></div>
+   <div class="card" style="background:rgba(255,255,255,.06);border-color:rgba(227,181,90,.3)"><div class="n">04</div><h3>De moto a imóvel</h3><p style="color:#cfc8bb">Cartas para moto, carro, caminhão, imóvel e outras modalidades disponíveis.</p></div>
+   <div class="card" style="background:rgba(255,255,255,.06);border-color:rgba(227,181,90,.3)"><div class="n">05</div><h3>Parcela planejada</h3><p style="color:#cfc8bb">Você escolhe o prazo e a parcela que cabe no orçamento. Reajuste anual conforme o plano.</p></div>
+   <div class="card" style="background:rgba(255,255,255,.06);border-color:rgba(227,181,90,.3)"><div class="n">06</div><h3>Administradora sólida</h3><p style="color:#cfc8bb">Consórcio Magalu, administradora autorizada pelo Banco Central.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="campanha" class="dark" style="background:linear-gradient(180deg,#0f2d21,#153427);padding-top:20px" data-ate="2026-12-23">
+ <div class="wrap center">
+  <span class="kicker">Campanha de aniversário · válida até 23/12/2026</span>
+  <h2 class="sec-title">Taxa de administração com desconto</h2>
+  <p class="lead">Exemplos reais da campanha do Consórcio Magalu. Me chama que eu simulo o valor que você precisa.</p>
+  <div class="camp" style="text-align:left">
+   <div class="offer"><div class="t">Imóvel</div><div class="off">até 30% off <small>na taxa</small></div><div class="ex">Crédito de R$ 110 mil · 219 meses · plano linear<br>de <s>R$ 651,90</s> por<b>R$ 614,80/mês</b></div></div>
+   <div class="offer"><div class="t">Carro</div><div class="off">até 25% off <small>na taxa</small></div><div class="ex">Crédito de R$ 40 mil · 99 meses · plano linear<br>de <s>R$ 501,09</s> por<b>R$ 480,38/mês</b></div></div>
+   <div class="offer"><div class="t">Moto</div><div class="off">30% off <small>na taxa</small></div><div class="ex">Crédito de R$ 20 mil · 80 meses · plano 50/50*<br>de <s>R$ 204,00</s> por<b>R$ 181,05/mês</b></div></div>
+  </div>
+  <div style="margin-top:28px"><a class="btn btn-gold" data-wa="Oi Vagner, vi a campanha de aniversário no site e quero uma simulação" href="#">Quero aproveitar a campanha</a></div>
+  <p class="legal">Ofertas válidas até 23/12/2026 ou enquanto houver vagas nos grupos. Taxas reduzidas: imóvel linear R$ 110–220 mil de 22% para 15%; carro linear R$ 40–80 mil de 20% para 15%; moto 50/50 R$ 20–30 mil de 27% para 18%. Fundo de reserva de 1% (moto 2%). Parcelas com seguro de vida opcional, conforme as condições do plano. *Plano 50/50: a parcela corresponde a 50% do valor do crédito e o saldo residual é negociado no momento da contemplação, conforme as regras do grupo. Reajuste anual em outubro (IPCA para veículos, INCC para imóveis). Contemplação por sorteio ou lance. Sujeito a análise de crédito e às condições do plano. Imagens meramente ilustrativas.</p>
+ </div>
+</section>
+
+<section id="conquistas">
+ <div class="wrap center">
+  <span class="kicker">O que dá pra conquistar</span>
+  <h2 class="sec-title">Uma carta de crédito, vários caminhos</h2>
+  <p class="lead">A carta de imóvel, por exemplo, não serve só pra casa pronta.</p>
+  <div class="uses" style="text-align:left">
+   <div class="use"><span>🏠</span>Casa ou apartamento<small>pronto ou na planta</small></div>
+   <div class="use"><span>🌱</span>Terreno<small>e construir do zero</small></div>
+   <div class="use"><span>🛠️</span>Reforma<small>ou ampliação</small></div>
+   <div class="use"><span>🏡</span>Chácara ou sítio<small>conforme regras do grupo</small></div>
+   <div class="use"><span>🚗</span>Carro<small>0 km ou seminovo</small></div>
+   <div class="use"><span>🏍️</span>Moto<small>pra trabalhar ou passear</small></div>
+   <div class="use"><span>🚚</span>Caminhão<small>e veículos pesados</small></div>
+   <div class="use"><span>✨</span>Outros projetos<small>conforme as modalidades disponíveis</small></div>
+  </div>
+ </div>
+</section>
+
+<section id="como-funciona" style="background:var(--cream)">
+ <div class="wrap center">
+  <span class="kicker">Como funciona</span>
+  <h2 class="sec-title">Do sonho à contemplação, em 4 passos</h2>
+  <div class="steps" style="text-align:left">
+   <div class="step"><h3>Você me conta o objetivo</h3><p>Casa, carro, moto: qual o valor e quanto cabe de parcela.</p></div>
+   <div class="step"><h3>Eu monto a simulação</h3><p>Comparo prazos e planos e te mostro o custo total, sem letra miúda.</p></div>
+   <div class="step"><h3>Você entra no grupo</h3><p>Todo mês tem assembleia, com sorteio e lances.</p></div>
+   <div class="step"><h3>Contemplação</h3><p>Por sorteio ou lance. Aí é só usar a carta de crédito na sua conquista.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="loja">
+ <div class="wrap">
+  <div class="center"><span class="kicker">Atendimento presencial</span><h2 class="sec-title">Vem tomar um café comigo na loja</h2></div>
+  <div class="store">
+   <img src="vagner_notebook_loja.jpg" alt="Vagner atendendo na loja Magalu de João Pinheiro">
+   <div class="box">
+    <h3>Loja Magalu · João Pinheiro/MG</h3>
+    <p>R. Deputado Quintino Vargas, João Pinheiro, MG · 38770-000</p>
+    <p>Atendimento presencial na loja e pelo WhatsApp.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+     <a class="btn btn-green" href="https://www.google.com/maps/search/?api=1&query=Magazine+Luiza+R.+Deputado+Quintino+Vargas+Jo%C3%A3o+Pinheiro+MG" target="_blank" rel="noopener">📍 Ver no mapa</a>
+     <a class="btn btn-gold" data-wa="Oi Vagner, quero passar na loja pra conversar sobre consórcio" href="#">Marcar horário</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sim" id="simulacao">
+ <div class="wrap center">
+  <span class="kicker">Simulação grátis</span>
+  <h2 class="sec-title">Receba uma simulação personalizada</h2>
+  <p class="lead">Responda 3 perguntas e fale comigo direto no WhatsApp. Seus dados não ficam salvos neste site.</p>
+  <div class="form">
+   <label for="nome">Seu nome</label>
+   <input id="nome" placeholder="Como posso te chamar?">
+   <label>O que você quer conquistar?</label>
+   <div class="chips" id="obj"><span class="chip">Casa ou apartamento</span><span class="chip">Terreno ou construção</span><span class="chip">Reforma</span><span class="chip">Carro</span><span class="chip">Moto</span><span class="chip">Caminhão</span><span class="chip">Outro projeto</span></div>
+   <label for="valor">Valor aproximado do crédito</label>
+   <select id="valor"><option value="">Escolha uma faixa</option><option>Até R$ 30 mil</option><option>De R$ 30 a 80 mil</option><option>De R$ 80 a 150 mil</option><option>De R$ 150 a 300 mil</option><option>De R$ 300 a 500 mil</option><option>Acima de R$ 500 mil</option></select>
+   <label for="parcela">Quanto cabe de parcela por mês?</label>
+   <input id="parcela" inputmode="numeric" placeholder="Ex.: R$ 800">
+   <button class="btn btn-green" id="enviar">💬 Enviar pelo WhatsApp</button>
+   <p class="note">Ao tocar, o WhatsApp abre com a mensagem pronta para você enviar.</p>
+  </div>
+ </div>
+</section>
+
+<section id="duvidas">
+ <div class="wrap center">
+  <span class="kicker">Dúvidas frequentes</span>
+  <h2 class="sec-title">Antes de decidir</h2>
+  <div class="faq" style="text-align:left">
+   <details><summary>Consórcio tem juros?</summary><p>Não. O custo do consórcio é a taxa de administração, diluída nas parcelas, mais o fundo de reserva e o seguro, conforme o plano.</p></details>
+   <details><summary>Dá pra ser contemplado no primeiro mês?</summary><p>Dá, por sorteio ou por lance, mas ninguém pode garantir quando. Desconfie de quem promete data de contemplação.</p></details>
+   <details><summary>O que é lance embutido?</summary><p>É usar uma parte da própria carta de crédito como lance, sem tirar dinheiro do bolso. O valor recebido na contemplação fica menor. O percentual depende das regras do grupo.</p></details>
+   <details><summary>Consórcio ou financiamento?</summary><p>Se você precisa do bem agora, o financiamento entrega na hora, com juros. Se pode planejar, o consórcio costuma sair mais barato no total. Eu te mostro as duas contas lado a lado.</p></details>
+   <details><summary>O que é o plano 50/50?</summary><p>Até a contemplação, a parcela corresponde a 50% do valor do crédito. Depois de contemplado, o saldo restante é negociado conforme as regras do grupo, e a parcela muda. Eu explico tudo antes de você escolher.</p></details>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div class="row">
+   <div><img src="logo_light.png" alt="MELO"><div>Vagner Melo · Especialista em Consórcio Magalu</div><div>João Pinheiro/MG</div></div>
+   <div><div>📲 <a data-wa="Oi Vagner, vim pelo site" href="#">(38) 98401-2546</a></div><div>📸 <a href="https://www.instagram.com/consorciomelo/" target="_blank" rel="noopener">@consorciomelo</a></div></div>
+  </div>
+  <p class="disc">Consórcio é planejamento: a contemplação ocorre por sorteio ou lance, conforme as regras do grupo, e não há garantia de data. Há cobrança de taxa de administração, fundo de reserva e seguro conforme o plano. Crédito sujeito a análise. Condições sujeitas a alteração; consulte o regulamento do grupo. © 2026 MELO Soluções Financeiras &amp; Consórcio.</p>
+ </div>
+</footer>
+
+<a class="float" data-wa="Oi Vagner, vim pelo site e quero uma simulação" href="#" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg></a>
+
+<script>
+const WA='5538984012546';
+const link=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=link(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+// campanha some sozinha depois da validade
+const c=document.getElementById('campanha');
+if(c&&new Date()>new Date(c.dataset.ate+'T23:59:59-03:00'))c.remove();
+// chips
+let obj='';document.querySelectorAll('#obj .chip').forEach(ch=>ch.onclick=()=>{document.querySelectorAll('#obj .chip').forEach(x=>x.classList.remove('on'));ch.classList.add('on');obj=ch.textContent});
+document.getElementById('enviar').onclick=()=>{
+ const n=document.getElementById('nome').value.trim(),v=document.getElementById('valor').value,p=document.getElementById('parcela').value.trim();
+ let t='Oi Vagner! Vim pelo site e quero uma simulação.';
+ if(n)t+='\nNome: '+n; if(obj)t+='\nObjetivo: '+obj; if(v)t+='\nValor do crédito: '+v; if(p)t+='\nParcela que cabe: '+p;
+ window.open(link(t),'_blank');
+};
+</script>
+</body>
+</html>
