@@ -2,6 +2,8 @@
 Fonte: artes oficiais enviadas pelo Vagner em 02/12/2026. **Validade: até 23/12/2026** ("ofertas válidas enquanto houver disponibilidade de vagas nos grupos"). Depois de 23/12, NÃO usar estes valores: pedir a tabela nova ao Vagner.
 Ouvidoria: 0800 340 1214, opção 2. Fundo de reserva 1% (moto 2%). Seguro de vida opcional 0,0252% sobre a categoria (crédito + taxa adm. + fundo de reserva). Reajuste em outubro (IPCA para veículos, INCC para imóveis). Imagens meramente ilustrativas.
 
+**As parcelas das artes JÁ INCLUEM o seguro de vida opcional** (0,0252% ao mês sobre crédito + taxa + fundo; conferido na conta em 02/12: ex. 50/50 R$ 110 mil = R$ 356,62 + R$ 33,54 de seguro = R$ 390,16). Sempre escrever "parcela com seguro de vida opcional incluso".
+
 Planos:
 - **Linear**: parcela corresponde a 100% do valor do crédito.
 - **50/50** ("parcela reduzida até a contemplação"): parcela corresponde a 50% do valor do crédito; o saldo residual deverá ser negociado no momento da contemplação, conforme as regras do grupo. SEMPRE explicar isso quando citar 50/50.
