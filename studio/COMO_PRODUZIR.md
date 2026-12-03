@@ -84,3 +84,7 @@
 
 ## Como o Vagner se apresenta (02/12)
 - Usar sempre "Especialista em Consórcio Magalu" (nunca "representante") em slides, legendas, roteiros e respostas. Ex.: "Aqui é o Vagner, especialista em Consórcio Magalu em João Pinheiro".
+
+## Duração dos Reels (Story automático)
+Desde 03/12/2026 o Reels das 7h também sai no Story do Instagram (create_story), que aceita vídeo de 3 a 60 segundos.
+Todo Reels novo deve ter **no máximo 55 segundos**. O Vagner reposta no Status do WhatsApp manualmente.
