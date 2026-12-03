@@ -11,7 +11,7 @@ Reels 7h, carrosséis 12h. 03–09/12 já produzidos. "Você grava" = roteiro de
 | 13/12 Dom | Reel | Mito: "consórcio é só pra quem tem paciência" | Todos | Autoridade | Comenta MITO |
 | 14/12 Seg | Reel (Vagner grava) | Respondendo a pergunta mais feita da semana | Todos | Autoridade | Manda sua dúvida |
 | 15/12 Ter | Reel | Seu carro velho pode ser o lance do novo | Veículo | Educação | Comenta TROCA |
-| 15/12 Ter | Carrossel COMERCIAL | Campanha Aniversário: imóvel com até 30% off na taxa (tabela_cartas.md) | Imóvel | Comercial | Comenta QUERO |
+| 15/12 Ter | Carrossel COMERCIAL (JÁ PRODUZIDO E APROVADO, já na fila) | Campanha Aniversário: imóvel com até 30% off na taxa | Imóvel | Comercial | Comenta QUERO |
 | 16/12 Qua | Reel 3D | Do terreno à chave: 5 etapas para construir | Imóvel | Desejo | Comenta CASA |
 | 17/12 Qui | Reel | O que acontece se eu atrasar uma parcela? | Todos | Educação | Salva este vídeo |
 | 17/12 Qui | Carrossel | O que o vendedor não te conta (parte 1) | Todos | Autoridade | Manda pra quem vai fechar |
