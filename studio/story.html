@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:Montserrat,sans-serif;color:#153427;background:#EBE6E0}
+#bg{position:absolute;inset:0;background:radial-gradient(circle at 50% 35%,#F5F1EB 0%,#EBE6E0 55%,#DED6CB 100%)}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(21,52,39,.045) 2px,transparent 2px),linear-gradient(90deg,rgba(21,52,39,.045) 2px,transparent 2px);background-size:90px 90px}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.25}
+#top{position:absolute;top:150px;left:90px;right:90px;display:flex;justify-content:space-between;align-items:center}
+#top img{width:300px}
+#num{font-weight:800;font-size:30px;letter-spacing:3px;color:#A87A22}
+#slide{position:absolute;top:330px;bottom:300px;left:90px;right:90px;display:flex;flex-direction:column;justify-content:center;gap:40px}
+#foot{position:absolute;bottom:200px;left:90px;right:90px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:28px;color:#5d6f66}
+#dots{display:flex;gap:12px}#dots i{width:14px;height:14px;border-radius:50%;background:rgba(21,52,39,.2)}#dots i.on{background:#CE9B3A;width:40px;border-radius:7px}
+.kicker{font-weight:800;font-size:38px;letter-spacing:5px;text-transform:uppercase;color:#B8862F}
+.h1{font-family:Lora,serif;font-weight:700;font-size:104px;line-height:1.05}
+.h2{font-family:Lora,serif;font-weight:700;font-size:78px;line-height:1.12}
+.p{font-weight:600;font-size:46px;line-height:1.35;color:#2c4a3d}
+.g{color:#A87A22}.r{color:#B3412F}
+.hl{color:#F5F1EB;background:#153427;padding:0 16px;border-radius:12px}
+.big{font-family:Lora,serif;font-weight:700;font-size:200px;line-height:1;color:#CE9B3A}
+.card{background:rgba(255,255,255,.6);border:3px solid rgba(21,52,39,.12);border-radius:32px;padding:40px 46px}
+.item{display:flex;gap:26px;align-items:flex-start;font-weight:700;font-size:44px;line-height:1.25}
+.item b{flex:none;width:68px;height:68px;border-radius:50%;background:#153427;color:#F5F1EB;display:flex;align-items:center;justify-content:center;border:5px solid #CE9B3A;font-size:34px}
+.list{display:flex;flex-direction:column;gap:26px}
+.cta{display:inline-block;font-weight:900;font-size:56px;background:#153427;color:#F5F1EB;padding:28px 48px;border-radius:26px;border-bottom:9px solid #CE9B3A}
+.small{font-weight:500;font-size:28px;color:#5d6f66;line-height:1.4}
+.center{align-items:center;text-align:center}
+.hlg{color:#0e2a1f;background:#E3B55A;padding:0 16px;border-radius:12px}
+#ph{position:absolute;inset:0;background-size:cover;display:none}
+#ph:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,26,18,.55) 0%,rgba(8,26,18,0) 18%,rgba(8,26,18,0) 38%,rgba(10,32,23,.88) 60%,#0b2219 100%)}
+body.photo #ph{display:block}
+body.photo #slide{top:auto;bottom:290px;justify-content:flex-end;gap:30px;color:#F5F1EB}
+body.photo .p{color:#efe8dc}body.photo .kicker{color:#E3B55A}body.photo .small{color:#c9c2b6}
+body.photo #foot{color:#d9d2c5}body.photo #num{color:#E3B55A}
+body.photo .cta{background:#CE9B3A;color:#0e2a1f;border-bottom-color:#8a6420}
+body.photo #dots i{background:rgba(245,239,228,.3)}
+</style></head><body>
+<div id="bg"></div>
+<div class="blob" style="width:600px;height:600px;background:#CE9B3A;left:-200px;top:300px"></div>
+<div class="blob" style="width:500px;height:500px;background:#D9B877;right:-150px;bottom:100px"></div>
+<div id="grid"></div>
+<div id="ph"></div>
+<div id="top"><img id="logo" src="logo_full.png"><span id="num"></span></div>
+<div id="slide"></div>
+<div id="foot"><span>@consorciomelo</span><div id="dots"></div></div>
+<script>
+window.show=(slide,i,n)=>{document.body.className=slide.photo?'photo':'';const ph=document.getElementById('ph');
+if(slide.photo){ph.style.backgroundImage=`url(${slide.photo})`;ph.style.backgroundPosition=slide.pos||'center 15%';}
+document.getElementById('logo').src=slide.photo?'logo_light.png':'logo_full.png';const s=document.getElementById('slide');s.className=slide.center?'center':'';s.innerHTML=slide.html;
+document.getElementById('num').textContent=String(i+1).padStart(2,'0')+'/'+String(n).padStart(2,'0');
+document.getElementById('dots').innerHTML=Array.from({length:n},(_,k)=>`<i class="${k===i?'on':''}"></i>`).join('');}
+</script></body></html>
