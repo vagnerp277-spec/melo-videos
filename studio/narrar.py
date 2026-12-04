@@ -8,7 +8,7 @@ Requer a variável de ambiente ELEVENLABS_API_KEY e acesso a api.elevenlabs.io.
 import json, os, subprocess, sys, urllib.request
 
 VOICE_ID = "xqSMFF02zcDQweiy5lwT"
-MODEL = "eleven_multilingual_v2"
+MODEL = "eleven_v3"
 
 video, texto, out = sys.argv[1], sys.argv[2], sys.argv[3]
 key = os.environ.get("ELEVENLABS_API_KEY")
@@ -18,7 +18,7 @@ if not key:
 req = urllib.request.Request(
     f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}?output_format=mp3_44100_128",
     data=json.dumps({"text": texto, "model_id": MODEL,
-                     "voice_settings": {"stability": 0.32, "similarity_boost": 0.85, "style": 0.45, "use_speaker_boost": True, "speed": 1.12}}).encode(),
+                     "voice_settings": {"stability": 0.5, "similarity_boost": 0.85}}).encode(),
     headers={"xi-api-key": key, "Content-Type": "application/json", "Accept": "audio/mpeg"}, method="POST")
 voz = out.replace(".mp4", "_voz.mp3")
 with urllib.request.urlopen(req, timeout=120) as r, open(voz, "wb") as f:

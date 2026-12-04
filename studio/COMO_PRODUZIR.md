@@ -48,8 +48,10 @@
 - Termine com o CTA falado ("Comenta CONSÓRCIO que eu te mando uma simulação grátis"). Os avisos legais ficam na tela, não precisam ser falados.
 - Se a API falhar (sem chave, sem créditos, erro), publique o vídeo SEM narração e avise o Vagner no resumo.
 
-## Voz natural (atualizado 02/12)
-- Configuração da voz: stability 0.32, style 0.45, speed 1.12 (já nos scripts).
+## Voz natural (atualizado 04/12 – aprovado pelo Vagner)
+- Modelo eleven_v3, stability 0.5, similarity 0.85 (já nos scripts). Soa bem mais natural que o v2.
+- Na série "Faz a conta comigo", cada fala do roteiro começa com uma tag de emoção em inglês: [casual], [thoughtful], [surprised], [sighs], [warmly], [excited]. Nos Reels 2D e 3D NÃO use tags (a legenda karaokê mostraria a tag).
+- Roteiro coloquial, como se falasse no balcão: "Ó, se você...", "já parou pra pensar", "E olha que eu nem contei..., hein", reticências para pausas, números por extenso.
 - Escrever o texto como fala de conversa: "Primeiro, ... Segundo, ..." em vez de "Um: ... Dois: ...".
 - Evitar frases curtas demais e muitos pontos finais; usar vírgulas e expressões como "olha só", "presta atenção", "e aí".
 

@@ -10,7 +10,7 @@ Requer ELEVENLABS_API_KEY (veja COMO_PRODUZIR.md), google-chrome e playwright.""
 import base64, functools, http.server, json, os, subprocess, sys, tempfile, threading, urllib.request
 
 VOICE_ID = "xqSMFF02zcDQweiy5lwT"
-VOICE = {"stability": 0.32, "similarity_boost": 0.85, "style": 0.45, "use_speaker_boost": True, "speed": 1.12}
+VOICE = {"stability": 0.5, "similarity_boost": 0.85}
 here = os.path.dirname(os.path.abspath(__file__))
 spec_path, out = sys.argv[1], sys.argv[2]
 frames = sys.argv[sys.argv.index("--frames") + 1] if "--frames" in sys.argv else None
@@ -25,7 +25,7 @@ texto = " ".join(falas)
 if not (os.path.exists(voz) and os.path.exists(wpath)):
     req = urllib.request.Request(
         f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}/with-timestamps?output_format=mp3_44100_128",
-        data=json.dumps({"text": texto, "model_id": "eleven_multilingual_v2", "voice_settings": VOICE}).encode(),
+        data=json.dumps({"text": texto, "model_id": "eleven_v3", "voice_settings": VOICE}).encode(),
         headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"], "Content-Type": "application/json"}, method="POST")
     j = json.load(urllib.request.urlopen(req, timeout=180))
     open(voz, "wb").write(base64.b64decode(j["audio_base64"]))
