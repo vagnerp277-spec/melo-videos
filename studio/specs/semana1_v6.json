@@ -1,4 +1,4 @@
-{"disc":"Exemplo ilustrativo. Percentual de lance embutido conforme regras do grupo. Há taxa de administração.",
+{"disc":"Exemplo ilustrativo. Percentual de lance embutido conforme regras do grupo.",
 "scenes":[
 {"dur":3.4,"html":"<div class='el kicker' data-at='0'>Pouca gente conhece</div><div class='el h1' data-at='0.3'>Dar lance <span class='hl' data-hl='1'>sem dinheiro</span> guardado?</div>"},
 {"dur":4.6,"html":"<div class='el pill good' data-at='0' data-a='pop'><span class='ic'>✓</span>LANCE EMBUTIDO</div><div class='el h2' data-at='0.4'>Você usa parte da <span class='g'>própria carta de crédito</span> como lance.</div>"},

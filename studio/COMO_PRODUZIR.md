@@ -9,7 +9,8 @@
 - Funciona: educativo (mitos, fatos, comparações com números), humor/identificação, resultado real. NÃO fazer post de oferta/preço/promoção (pior alcance).
 - 0–3 s: gancho forte (pílula "PARE AGORA"/"VOCÊ SABIA" + título grande). 67–93% pulavam nos 3 s iniciais.
 - Fim: CTA de comentário ("Comenta CONSÓRCIO/LANCE/EU/o número") — a conta tinha zero comentários.
-- Sempre o aviso: contemplação por sorteio ou lance; há taxa de administração. Números = "exemplo ilustrativo".
+- Sempre o aviso: contemplação por sorteio ou lance, conforme as regras do grupo. Números = "exemplo ilustrativo".
+- NÃO usar a frase "Há (cobrança de) taxa de administração" em nenhum post, vídeo, legenda ou descrição (decisão do Vagner em 04/12). Falar da taxa só quando o conteúdo for sobre ela (ex.: desconto na taxa, "pergunte a taxa total").
 - Não colocar o logo Magalu como arte gráfica nos vídeos/slides (a identidade é MELO). Fotos reais do Vagner com crachá/cordão Magalu ou dentro da loja Magazine Luiza estão LIBERADAS (aprovado pelo Vagner em 02/12). Não prometer contemplação garantida.
 
 ## Como renderizar
@@ -38,7 +39,7 @@
 
 ## Carrosséis (2 por semana, terça e quinta às 12h)
 - Formato que mais performou na conta ("5 fatos sobre consórcio" teve o maior alcance).
-- Spec JSON com "slides" [{html, center?}] usando as classes de carrossel.html (kicker, h1, h2, p, g, r, hl, big, card, list/item, cta, small). 6–8 slides: capa com gancho, 1 ideia por slide, último slide com CTA + aviso de sorteio/lance e taxa de administração.
+- Spec JSON com "slides" [{html, center?}] usando as classes de carrossel.html (kicker, h1, h2, p, g, r, hl, big, card, list/item, cta, small). 6–8 slides: capa com gancho, 1 ideia por slide, último slide com CTA + aviso de sorteio/lance (sem a frase da taxa de administração).
 - `python3 render_carrossel.py spec.json pasta prefixo` gera JPEGs 1080x1350 (4:5). Salve em carrosseis/AAAAMMDD_tema_NN.jpg e o spec em studio/specs/.
 - Acrescente em fila_carrossel.json: {data, tema, imagens:[caminhos relativos], legenda (gancho + CTA + mesmo rodapé)}.
 
@@ -61,7 +62,7 @@
 - Spec: {"segs":[{"obj", "html", "fala", "cta"?, "disc"?}]}.
   - 1ª cena = gancho (obj "carta" ou "carta_carro"; html com <div class='kick'>…</div><div class='h'>…<b>destaque</b></div>).
   - Itens: html "<div class='num'>N</div><div class='h'>Título<br><b>destaque</b></div>" (no máx. 2 linhas curtas de título).
-  - Última cena: pergunta + "cta" (ex.: "Comenta o número") + "disc" com o aviso legal (sorteio/lance, taxa de administração, regras do grupo/análise de crédito).
+  - Última cena: pergunta + "cta" (ex.: "Comenta o número") + "disc" com o aviso legal (sorteio/lance, regras do grupo/análise de crédito; sem a frase da taxa de administração).
   - "fala" é o trecho narrado daquela cena (falado e natural: "Primeiro, …", "E sétimo, …"). A cena troca quando a fala dela começa. Total ideal 25–40 s.
 - Objetos prontos em studio/3d/props.js (PROPS): carta, carta_carro, casa, predio, casa_predio, na_planta, terreno, construir, reforma, quitar, chacara, carro, moto, caminhao, cofrinho, aviao, calendario, moedas, dinheiro, sorteio, ok, nao, trofeu. Para um tema novo, crie um objeto novo em props.js com os helpers (box, mesh, materiais GOLD/CREAM/GREEN…), mantendo o estilo (formas arredondadas, cores da marca, cabe no pedestal).
 - Prévia (sem gastar tempo de render): `cd studio/3d && python3 produzir_3d.py ../specs/SPEC.json /tmp/x.mp4 --frames 2,10,20,30` → olhe os JPGs (título, legenda e objeto sem se sobrepor; aviso legal legível no fim). A voz é gerada nessa 1ª chamada e reaproveitada depois (arquivos /tmp/x_voz.mp3 e /tmp/x_words.json).
@@ -96,7 +97,7 @@ Sempre "João Pinheiro e região" (ou "João Pinheiro/MG e região") em legendas
 
 ## Série "Faz a conta comigo" (personagem 3D do Vagner) – aprovada em 04/12
 - 1 Reel por semana, sempre no DOMINGO, no lugar de um Reel 2D. Personagem 3D (gerado no Gemini a partir das fotos do Vagner), poses em studio/personagem/: aponta, sorri, surpreso, surpreso2, pensa, joinha, bracos, tchau (PNG sem fundo, mesma escala: use height = altura_do_png × 0.92 px).
-- Formato: uma conta de dinheiro do dia a dia em 5–6 cenas (gancho com valor → a conta → o número grande que choca → a virada → consórcio como planejamento → "Comenta PALAVRA"). 30–40 s. Números sempre "exemplo ilustrativo", sem preço de carta nem promessa de contemplação; aviso legal no rodapé.
+- Formato: uma conta de dinheiro do dia a dia em 5–6 cenas (gancho com valor → a conta → o número grande que choca → a virada → consórcio como planejamento → "Comenta PALAVRA"). 30–40 s. Números sempre "exemplo ilustrativo", sem preço de carta nem promessa de contemplação; rodapé: "Exemplo ilustrativo. Contemplação por sorteio ou lance, conforme regras do grupo."
 - Ideias: aluguel x 10 anos (feito, 13/12); juros de um carro de R$ 60 mil financiado; R$ 500/mês por 5 anos guardados x consórcio; quanto custa esperar juntar à vista com a inflação; quanto da renda dá para pôr na parcela; moto financiada x consórcio.
 - Produção: copie studio/fazconta/anim_aluguel.html para anim_TEMA.html e troque só o array SC (html de cada cena com classes .e e data-t = segundos depois do início da fala daquela cena; data-count/data-fmt para números que sobem) e a pose de cada cena. Roteiro = lista de falas (1 por cena) em fazconta/roteiro_TEMA.json, linguagem falada.
   1. `python3 fazconta/voz.py fazconta/roteiro_TEMA.json /tmp/fc` (precisa ELEVENLABS_API_KEY)
