@@ -88,3 +88,6 @@
 ## Duração dos Reels (Story automático)
 Desde 03/12/2026 o Reels das 7h também sai no Story do Instagram (create_story), que aceita vídeo de 3 a 60 segundos.
 Todo Reels novo deve ter **no máximo 55 segundos**. O Vagner reposta no Status do WhatsApp manualmente.
+
+## Área de atendimento (03/12)
+Sempre "João Pinheiro e região" (ou "João Pinheiro/MG e região") em legendas, rodapés, artes e textos. Nunca só "João Pinheiro".
