@@ -9,7 +9,7 @@ Reels 7h, carrosséis 12h. 03–09/12 já produzidos. "Você grava" = roteiro de
 | 11/12 Sex | Reel | Moto de R$ 20 mil: financiar ou consórcio? | Moto | Educação | Comenta MOTO |
 | 12/12 Sáb | Reel 3D | 5 coisas que a carta de serviços paga | Serviços | Desejo | Comenta o número |
 | 13/12 Dom | Reel "Faz a conta comigo" (personagem 3D, JÁ PRODUZIDO, já na fila.json) | Aluguel de R$ 800: quanto vai embora em 10 anos | Imóvel | Educação | Comenta CASA |
-| — | (o Reel "Mito: consórcio é só pra quem tem paciência" passa para 20/12 ou depois) | | | | |
+| — | (o Reel "Mito: consórcio é só pra quem tem paciência" vai para um dia de Reel 2D depois de 13/12) | | | | |
 | 14/12 Seg | Reel (Vagner grava) | Respondendo a pergunta mais feita da semana | Todos | Autoridade | Manda sua dúvida |
 | 15/12 Ter | Reel | Seu carro velho pode ser o lance do novo | Veículo | Educação | Comenta TROCA |
 | 15/12 Ter | Carrossel COMERCIAL (JÁ PRODUZIDO E APROVADO, já na fila) | Campanha Aniversário: imóvel com até 30% off na taxa | Imóvel | Comercial | Comenta QUERO |
