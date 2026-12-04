@@ -91,3 +91,12 @@ Todo Reels novo deve ter **no máximo 55 segundos**. O Vagner reposta no Status 
 
 ## Área de atendimento (03/12)
 Sempre "João Pinheiro e região" (ou "João Pinheiro/MG e região") em legendas, rodapés, artes e textos. Nunca só "João Pinheiro".
+
+## Série "Faz a conta comigo" (personagem 3D do Vagner) – aprovada em 04/12
+- 1 Reel por semana, sempre no DOMINGO, no lugar de um Reel 2D. Personagem 3D (gerado no Gemini a partir das fotos do Vagner), poses em studio/personagem/: aponta, sorri, surpreso, surpreso2, pensa, joinha, bracos, tchau (PNG sem fundo, mesma escala: use height = altura_do_png × 0.92 px).
+- Formato: uma conta de dinheiro do dia a dia em 5–6 cenas (gancho com valor → a conta → o número grande que choca → a virada → consórcio como planejamento → "Comenta PALAVRA"). 30–40 s. Números sempre "exemplo ilustrativo", sem preço de carta nem promessa de contemplação; aviso legal no rodapé.
+- Ideias: aluguel x 10 anos (feito, 13/12); juros de um carro de R$ 60 mil financiado; R$ 500/mês por 5 anos guardados x consórcio; quanto custa esperar juntar à vista com a inflação; quanto da renda dá para pôr na parcela; moto financiada x consórcio.
+- Produção: copie studio/fazconta/anim_aluguel.html para anim_TEMA.html e troque só o array SC (html de cada cena com classes .e e data-t = segundos depois do início da fala daquela cena; data-count/data-fmt para números que sobem) e a pose de cada cena. Roteiro = lista de falas (1 por cena) em fazconta/roteiro_TEMA.json, linguagem falada.
+  1. `python3 fazconta/voz.py fazconta/roteiro_TEMA.json /tmp/fc` (precisa ELEVENLABS_API_KEY)
+  2. Prévia: `python3 fazconta/render.py fazconta/anim_TEMA.html /tmp/fc /tmp/x.mp4 --frames 2,8,15,25` e olhe os JPGs
+  3. Final: `python3 fazconta/render.py fazconta/anim_TEMA.html /tmp/fc ../video_AAAAMMDD_tema.mp4 SEED` (~5 min)
