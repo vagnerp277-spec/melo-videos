@@ -103,3 +103,22 @@ Sempre "João Pinheiro e região" (ou "João Pinheiro/MG e região") em legendas
   1. `python3 fazconta/voz.py fazconta/roteiro_TEMA.json /tmp/fc` (precisa ELEVENLABS_API_KEY)
   2. Prévia: `python3 fazconta/render.py fazconta/anim_TEMA.html /tmp/fc /tmp/x.mp4 --frames 2,8,15,25` e olhe os JPGs
   3. Final: `python3 fazconta/render.py fazconta/anim_TEMA.html /tmp/fc ../video_AAAAMMDD_tema.mp4 SEED` (~5 min)
+
+## Diretrizes de algoritmo, intenção e qualidade (definidas pelo Vagner em 05/12) – OBRIGATÓRIAS
+### 1. Otimização pro algoritmo
+Toda peça é desenhada para gerar, de forma natural: tempo de permanência, retenção, replays, salvamentos, compartilhamentos e comentários espontâneos.
+- Retenção: gancho nos 2 primeiros segundos; abrir uma pergunta e só responder no fim (loop aberto); cortes a cada 2–3 s; nada de introdução.
+- Replay: final que conversa com o início (loop) ou número/detalhe que passa rápido e dá vontade de rever.
+- Salvamento: conteúdo útil para consultar depois (conta, checklist, lista, comparação) + "salva pra não esquecer" só quando fizer sentido.
+- Compartilhamento: situação com que a pessoa se identifica ou que quer mostrar para alguém ("manda pra quem paga aluguel").
+- Comentário espontâneo: pergunta de opinião/escolha fácil (1, 2 ou 3; "qual você acreditava?") além da palavra-chave do CTA.
+### 2. Marketing de intenção
+Antes de escrever, defina a INTENÇÃO da peça (ex.: fazer quem paga aluguel pedir simulação de imóvel). O início precisa: despertar curiosidade imediata, comunicar um benefício específico (com número ou resultado concreto) e dar motivo para continuar. Nada de conteúdo que só informa: provoque desejo, identificação ou curiosidade.
+### 3. QMN (checar ANTES de entregar; se alguma resposta for "não", reestruture tudo)
+1. Um desconhecido que nunca ouviu falar de consórcio entenderia?
+2. Existe uma promessa clara no início?
+3. O benefício é específico (número, prazo, situação real)?
+4. Existe motivo para salvar ou compartilhar?
+5. É melhor que a média do nicho (não é mais um "consórcio não tem juros" genérico)?
+### 4. Entrega
+Em todo resumo de conteúdo enviado ao Vagner, inclua para cada peça: a intenção, o resultado do QMN e os sinais otimizados (quais e por que aumentam a distribuição).
