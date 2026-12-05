@@ -122,3 +122,20 @@ Antes de escrever, defina a INTENÇÃO da peça (ex.: fazer quem paga aluguel pe
 5. É melhor que a média do nicho (não é mais um "consórcio não tem juros" genérico)?
 ### 4. Entrega
 Em todo resumo de conteúdo enviado ao Vagner, inclua para cada peça: a intenção, o resultado do QMN e os sinais otimizados (quais e por que aumentam a distribuição).
+### 5. Regra Zero – análise dos últimos 30 posts (refazer toda semana com dados reais do Windsor; nunca inventar métricas)
+Base de 05/12/2026 (30 posts, fev–dez/2026). Só 1 post teve salvamentos (13º: 4) → amostra pequena para "salvos".
+REPETIR:
+1. Carrossel numerado ligado a um momento de dinheiro ("3 jeitos de usar o 13º" = 1.016 views, 28 compartilhamentos, 4 salvos; "5 fatos sobre consórcio" = 898 views, 4 compart.).
+2. Data/assunto do momento com dinheiro na mão (13º, Natal: 313 views, 2 compart.).
+3. Prova real: cliente recebendo o bem (entrega da moto = 809 views, 3 compart.).
+4. Comparação com números concretos (financiamento x consórcio: 427 views; R$ 50 mil: 279).
+5. Pergunta de escolha fácil (1, 2 ou 3) e humor/identificação (meme da casa = 655 views) — únicos que geraram comentário/alcance acima da média.
+PARAR:
+1. Arte de oferta/preço (Dia dos Pais 52–56 views, Black Friday 31, Black das Blacks 31; 0 salvos, 0 compart.).
+2. Frase motivacional genérica sem promessa ("Não deixe seus planos para depois" 112, "Você pode TUDO" 61, "qual porta você escolheria" 56).
+3. Lista de produtos/assembleia e urgência com jargão ("Super assembleia", "contemplação imediata": 54–72 views).
+### 6. Distribuição para desconhecidos
+Quem vê nunca ouviu falar do perfil: conexão em poucos segundos, linguagem simples, ritmo rápido, exemplo concreto (valor, situação de João Pinheiro e região).
+PROIBIDO: conteúdo genérico; trend sem estratégia; depender dos seguidores atuais; jargão que afasta iniciante (assembleia, carta, lance embutido sem explicar); CTA artificial só para gerar comentário. Cada elemento precisa de um objetivo.
+### 7. Formato de entrega de cada peça
+Intenção estratégica → Gancho → Estrutura completa → Otimização pro algoritmo → Marketing de intenção → Validação QMN → Sugestões para aumentar o alcance.
