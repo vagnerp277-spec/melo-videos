@@ -91,4 +91,20 @@ export const PROPS={
  trofeu:()=>{const g=G();g.add(box(1.1,.35,1.1,DGREEN,0,.18,0));g.add(cyl(.12,.18,.7,GOLD,0,.7,0));
   const cup=mesh(new THREE.CylinderGeometry(.75,.35,1,40,1,true),GOLD,0,1.55,0);cup.material.side=THREE.DoubleSide;g.add(cup);
   for(const s of[-1,1]){const h=mesh(new THREE.TorusGeometry(.3,.06,12,32,Math.PI),GOLD,s*.78,1.6,0);h.rotation.z=s*-Math.PI/2;g.add(h)}return g},
+ // bolo de casamento/festa em 3 andares com alianças no topo
+ bolo:()=>{const g=G();g.add(cyl(1.35,1.35,.12,GOLD,0,.06,0,48));
+  [[1.15,.7,.47],[.85,.6,1.12],[.55,.5,1.67]].forEach(([r,h,y])=>{g.add(cyl(r,r,h,CREAM,0,y,0,48));g.add(mesh(new THREE.TorusGeometry(r,.05,10,48),GOLD,0,y-h/2+.05,0).rotateX(Math.PI/2))});
+  for(let i=0;i<8;i++){const a=i/8*Math.PI*2;g.add(mesh(new THREE.SphereGeometry(.09,14,10),GREEN,Math.cos(a)*1.17,.85,Math.sin(a)*1.17))}
+  const r1=mesh(new THREE.TorusGeometry(.26,.06,14,40),GOLD,-.2,2.25,0),r2=mesh(new THREE.TorusGeometry(.26,.06,14,40),GOLD,.2,2.25,.05);r1.rotation.y=-.35;r2.rotation.y=.35;g.add(r1,r2);return g},
+ // capelo de formatura + diploma (faculdade, curso, pós)
+ capelo:()=>{const g=G();for(let i=0;i<3;i++){const b=box(1.9,.28,1.3,[GREEN,CREAM,RED][i],0,.14+i*.29,0);b.rotation.y=i*.18-.15;g.add(b)}
+  g.add(cyl(.55,.6,.45,DARK,0,1.12,0,32));const top=box(1.9,.08,1.9,DARK,0,1.38,0);top.rotation.y=Math.PI/4;g.add(top);
+  g.add(cyl(.08,.08,.08,GOLD,0,1.45,0,16));g.add(box(.06,.75,.06,GOLD,.85,1.05,0));g.add(cyl(.1,.04,.22,GOLD,.85,.62,0,12));
+  const dip=cyl(.18,.18,1.5,CREAM,-1.25,.2,.6,24);dip.rotation.z=Math.PI/2;dip.rotation.y=.4;g.add(dip);
+  const lac=cyl(.2,.2,.12,RED,-1.25,.2,.6,24);lac.rotation.z=Math.PI/2;lac.rotation.y=.4;g.add(lac);g.userData.float=true;return g},
+ // dente brilhante (saúde, dentista, estética)
+ dente:()=>{const g=G();const W=M(0xFFFFFF,.25,.05);const c=mesh(new THREE.SphereGeometry(.95,40,28),W,0,2.0,0);c.scale.set(1.1,.85,.9);g.add(c);
+  for(const x of[-.45,.45]){const r=mesh(new THREE.ConeGeometry(.38,1.5,28),W,x,.95,0);r.rotation.z=Math.PI+(x>0?-.15:.15);g.add(r)}
+  for(const[x,y,s]of[[1.25,2.7,.22],[-1.2,2.9,.16],[1.0,3.2,.12]]){const sp=mesh(new THREE.OctahedronGeometry(s),GOLD,x,y,.3);g.add(sp)}
+  g.userData.float=true;return g},
 };

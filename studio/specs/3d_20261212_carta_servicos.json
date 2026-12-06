@@ -1,0 +1,41 @@
+{
+ "segs": [
+  {
+   "obj": "carta",
+   "html": "<div class='kick'>Não é só casa e carro</div><div class='h'>5 coisas que a<br><b>carta de serviços</b> paga</div>",
+   "fala": "Consórcio não é só pra casa e carro não, viu? Olha só cinco coisas que a carta de serviços pode pagar, e a última quase ninguém sabe."
+  },
+  {
+   "obj": "aviao",
+   "html": "<div class='num'>1</div><div class='h'>A viagem<br><b>dos sonhos</b></div>",
+   "fala": "Primeiro, aquela viagem dos sonhos, passagem e hospedagem."
+  },
+  {
+   "obj": "bolo",
+   "html": "<div class='num'>2</div><div class='h'>Casamento<br>ou <b>festa</b></div>",
+   "fala": "Segundo, a festa de casamento, de quinze anos ou de formatura."
+  },
+  {
+   "obj": "capelo",
+   "html": "<div class='num'>3</div><div class='h'>Faculdade<br>ou <b>curso</b></div>",
+   "fala": "Terceiro, a faculdade, a pós ou aquele curso que muda a sua renda."
+  },
+  {
+   "obj": "dente",
+   "html": "<div class='num'>4</div><div class='h'>Saúde e<br><b>estética</b></div>",
+   "fala": "Quarto, tratamento de saúde e estética, tipo o dentista."
+  },
+  {
+   "obj": "reforma",
+   "html": "<div class='num'>5</div><div class='h'>Mão de obra<br>da <b>reforma</b></div>",
+   "fala": "E quinto, a mão de obra da reforma: pedreiro, pintor, eletricista."
+  },
+  {
+   "obj": "carta",
+   "html": "<div class='h'>Qual desses é o<br>seu plano pra <b>2027</b>?</div>",
+   "fala": "E aí, qual desses é o seu plano pra dois mil e vinte e sete? Comenta o número, e manda pra quem tá sonhando com um deles!",
+   "cta": "Comenta o número",
+   "disc": "Uso da carta conforme as regras do grupo e análise de crédito. Contemplação por sorteio ou lance, conforme as regras do grupo."
+  }
+ ]
+}
