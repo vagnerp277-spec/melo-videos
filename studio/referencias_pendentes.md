@@ -2,3 +2,4 @@
 - https://www.instagram.com/reel/DgXq30HxN4M/
 - https://www.instagram.com/p/DgfiHrDESn1/ (carrossel, 8+ slides)
 - https://www.instagram.com/reel/DfnBUFli3NX/
+- 11/12/2026 23h32: https://www.instagram.com/reel/Dgmz3a4yere/ (Reel, não analisado: Chrome desconectado)
