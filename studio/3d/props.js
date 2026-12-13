@@ -107,4 +107,21 @@ export const PROPS={
   for(const x of[-.45,.45]){const r=mesh(new THREE.ConeGeometry(.38,1.5,28),W,x,.95,0);r.rotation.z=Math.PI+(x>0?-.15:.15);g.add(r)}
   for(const[x,y,s]of[[1.25,2.7,.22],[-1.2,2.9,.16],[1.0,3.2,.12]]){const sp=mesh(new THREE.OctahedronGeometry(s),GOLD,x,y,.3);g.add(sp)}
   g.userData.float=true;return g},
+ // cadeado dourado (garantia / alienação / segurança)
+ cadeado:()=>{const g=G();g.add(box(1.7,1.4,.7,GOLD,0,1.0,0));
+  const arc=mesh(new THREE.TorusGeometry(.55,.13,18,48,Math.PI),M(0xC9CED0,.25,.9),0,1.7,0);g.add(arc);
+  for(const x of[-.55,.55])g.add(cyl(.13,.13,.35,M(0xC9CED0,.25,.9),x,1.62,0,20));
+  g.add(cyl(.16,.16,.1,DGREEN,0,1.12,.36,24).rotateX(Math.PI/2));g.add(box(.12,.34,.1,DGREEN,0,.9,.36));
+  g.userData.float=true;return g},
+ // troca de carro: carro antigo (creme) -> seta dourada -> carro novo (vermelho) com cadeado em cima
+ troca:()=>{const g=G();const mk=(mat)=>{const c=PROPS.carro();c.traverse(o=>{if(o.material===RED)o.material=mat});c.scale.setScalar(.5);return c};
+  const a=mk(M(0x9aa39c,.7));a.position.set(-1.05,0,.2);a.rotation.y=.35;g.add(a);
+  const b=mk(RED);b.position.set(1.05,0,.2);b.rotation.y=-.35;g.add(b);
+  g.add(box(.7,.14,.14,GOLD,0,1.05,.3));const tip=mesh(new THREE.ConeGeometry(.2,.35,24),GOLD,.45,1.05,.3);tip.rotation.z=-Math.PI/2;g.add(tip);
+  const l=PROPS.cadeado();l.scale.setScalar(.38);l.position.set(1.05,1.05,.2);g.add(l);return g},
+ // fachada de loja / concessionária com toldo listrado
+ loja:()=>{const g=G();g.add(box(3.2,1.9,1.3,CREAM,0,.95,0));
+  for(let i=0;i<8;i++)g.add(box(.4,.22,.5,i%2?CREAM:GREEN,-1.4+i*.4,1.95,.75));
+  g.add(box(1.6,.38,.1,GOLD,0,2.35,.66));g.add(box(1.0,1.0,.08,GLASS,-.8,.7,.66));g.add(box(.6,1.2,.08,WOOD,.85,.6,.66));
+  const c=PROPS.carro();c.scale.setScalar(.33);c.position.set(-.8,.25,.95);g.add(c);return g},
 };

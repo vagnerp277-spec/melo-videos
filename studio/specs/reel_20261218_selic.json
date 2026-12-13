@@ -1,0 +1,30 @@
+{
+ "narracao": "Os juros não caíram, a Selic ficou parada em treze vírgula setenta e cinco por cento. E isso mexe com o seu bolso de três jeitos em dois mil e vinte e sete. Primeiro, financiar carro ou casa continua caro, porque o juro do banco acompanha a Selic. Segundo, o dinheiro guardado rende mais, ou seja, é uma boa hora pra juntar o seu lance. E terceiro, o consórcio não cobra juros, então a sua parcela não sobe por causa da Selic, ela acompanha o valor do bem, conforme o contrato. Você acha que os juros caem em dois mil e vinte e sete? Sim ou não? E comenta SELIC que eu te mostro como planejar.",
+ "disc": "Selic de 13,75% ao ano mantida pelo Copom em 09/12/2026. Conteúdo educativo, não é recomendação de investimento. Parcela do consórcio reajustada conforme contrato. Contemplação por sorteio ou lance, conforme as regras do grupo.",
+ "scenes": [
+  {
+   "dur": 3.6,
+   "html": "<div class='el pill bad' data-at='0' data-a='pop'><span class='ic'>!</span>OS JUROS NÃO CAÍRAM</div><div class='el big' data-at='0' data-a='zoom' style='font-size:150px'>13,75%</div><div class='el p' data-at='1.2'><b>3 coisas</b> que isso muda no seu bolso em 2027</div>"
+  },
+  {
+   "dur": 4.4,
+   "html": "<div class='el pill bad' data-at='0' data-a='pop'><span class='ic'>1</span>FINANCIAR</div><div class='el h2' data-at='0.3'>Carro e casa financiados <span class='g'>continuam caros</span></div><div class='el p' data-at='1.6'>O juro do banco acompanha a Selic</div>"
+  },
+  {
+   "dur": 4.4,
+   "html": "<div class='el pill good' data-at='0' data-a='pop'><span class='ic'>2</span>GUARDAR</div><div class='el h2' data-at='0.3'>Dinheiro guardado <span class='g'>rende mais</span></div><div class='el p' data-at='1.6'>Boa hora pra <b>juntar o seu lance</b></div>"
+  },
+  {
+   "dur": 4.8,
+   "html": "<div class='el pill good' data-at='0' data-a='pop'><span class='ic'>3</span>CONSÓRCIO</div><div class='el h2' data-at='0.3'>Sem juros: a parcela <span class='g'>não sobe por causa da Selic</span></div><div class='el p' data-at='1.7'>Ela acompanha o valor do bem, conforme o contrato</div>"
+  },
+  {
+   "dur": 3.8,
+   "html": "<div class='el h2' data-at='0'>Os juros caem em 2027?</div><div class='el big' data-at='0.3' data-a='zoom' style='font-size:110px'>Sim ou não?</div><div class='el p' data-at='1.0'>Responde aqui embaixo 👇</div>"
+  },
+  {
+   "dur": 4.2,
+   "html": "<img class='el mark' src='logo_mark.png' data-at='0' data-a='pop'><div class='el h2' data-at='0.2'>Quer planejar 2027 <span class='g'>sem pagar juros</span>?</div><div class='el cta' data-at='0.7' data-a='pop' data-pulse>Comenta “SELIC”</div><div class='el small' data-at='1.2'>Vagner · @consorciomelo · João Pinheiro e região</div>"
+  }
+ ]
+}

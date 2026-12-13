@@ -1,0 +1,27 @@
+{
+ "segs": [
+  {"obj": "carta",
+   "html": "<div class='kick'>Vai dar lance?</div><div class='h'>5 coisas que você<br><b>precisa saber</b></div>",
+   "fala": "Vai dar lance no consórcio? Olha cinco coisas que você precisa saber antes, e a terceira tira o medo de muita gente."},
+  {"obj": "calendario",
+   "html": "<div class='num'>1</div><div class='h'>Só concorre<br>quem está <b>em dia</b></div>",
+   "fala": "Primeiro, só pode dar lance quem tá com as parcelas em dia."},
+  {"obj": "trofeu",
+   "html": "<div class='num'>2</div><div class='h'>Ganha a<br><b>maior oferta</b></div>",
+   "fala": "Segundo, quem leva é a maior oferta do mês, em percentual da carta, conforme as regras do grupo."},
+  {"obj": "cofrinho",
+   "html": "<div class='num'>3</div><div class='h'>Não ganhou?<br><b>Não paga nada</b></div>",
+   "fala": "Terceiro, se o seu lance não ganhar, você não paga nada, o dinheiro continua com você."},
+  {"obj": "moedas",
+   "html": "<div class='num'>4</div><div class='h'>O lance<br><b>abate o saldo</b></div>",
+   "fala": "Quarto, se ganhar, o valor do lance abate o saldo, e diminui o prazo ou as parcelas."},
+  {"obj": "carta_carro",
+   "html": "<div class='num'>5</div><div class='h'>Existe lance<br><b>sem tirar do bolso</b></div>",
+   "fala": "E quinto, existe o lance embutido: você usa uma parte da própria carta, sem tirar dinheiro do bolso."},
+  {"obj": "sorteio",
+   "html": "<div class='h'>Qual desses<br>você <b>não sabia</b>?</div>",
+   "fala": "E aí, qual desses você não sabia? Comenta o número, e salva pra lembrar no dia do lance!",
+   "cta": "Comenta o número",
+   "disc": "Lance embutido e percentuais conforme as regras de cada grupo. O lance não garante a contemplação. Contemplação por sorteio ou lance, conforme as regras do grupo."}
+ ]
+}

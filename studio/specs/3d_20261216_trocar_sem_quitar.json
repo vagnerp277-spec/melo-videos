@@ -1,0 +1,24 @@
+{
+ "segs": [
+  {"obj": "carta_carro",
+   "html": "<div class='kick'>Tem carro no consórcio?</div><div class='h'>Dá pra trocar<br><b>sem quitar</b></div>",
+   "fala": "Você sabia que dá pra trocar de carro sem quitar o consórcio? Pouca gente sabe, então presta atenção nesses quatro passos."},
+  {"obj": "carro",
+   "html": "<div class='num'>1</div><div class='h'>Seu carro é<br><b>a garantia</b></div>",
+   "fala": "Primeiro, entende uma coisa: o carro que você comprou com a carta fica alienado, ele é a garantia do consórcio."},
+  {"obj": "loja",
+   "html": "<div class='num'>2</div><div class='h'>Escolhe o novo<br><b>na loja</b></div>",
+   "fala": "Segundo, você escolhe o carro novo na loja, e o seu atual pode entrar como parte do pagamento."},
+  {"obj": "cadeado",
+   "html": "<div class='num'>3</div><div class='h'>A garantia<br><b>muda de carro</b></div>",
+   "fala": "Terceiro, a garantia passa do carro antigo pro carro novo. É a tal da substituição de garantia."},
+  {"obj": "troca",
+   "html": "<div class='num'>4</div><div class='h'>Segue com<br><b>as parcelas</b></div>",
+   "fala": "E quarto, você continua pagando as suas parcelas normalmente, sem precisar quitar nada antes."},
+  {"obj": "carta",
+   "html": "<div class='h'>Manda pra quem<br>troca de carro<br><b>todo ano</b></div>",
+   "fala": "Tudo isso com aprovação da administradora e as parcelas em dia. Quer saber se dá pro seu caso? Comenta TROCA, e manda pra quem troca de carro todo ano!",
+   "cta": "Comenta TROCA",
+   "disc": "Sujeito à aprovação da administradora, parcelas em dia e análise do novo bem. Contemplação por sorteio ou lance, conforme as regras do grupo."}
+ ]
+}

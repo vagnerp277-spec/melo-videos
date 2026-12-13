@@ -1,0 +1,30 @@
+{
+ "narracao": "Carta contemplada baratinha, bem na época do décimo terceiro? Cuidado, presta atenção nesses três sinais de golpe antes de fazer qualquer PIX. Primeiro, pedem depósito antes de qualquer contrato com a administradora. Segundo, prometem contemplação garantida, ou na hora, e isso ninguém pode prometer, porque é por sorteio ou lance. Terceiro, a conversa é só pelo WhatsApp, e ninguém te mostra a administradora. Confere no site do Banco Central se ela é autorizada. Recebeu uma oferta assim? Me manda o print que eu confiro com você, de graça. Comenta ALERTA, e manda esse vídeo pra quem tá procurando carta contemplada.",
+ "disc": "Conteúdo educativo. Confira se a administradora é autorizada pelo Banco Central. No consórcio, a contemplação ocorre por sorteio ou lance, conforme as regras do grupo.",
+ "scenes": [
+  {
+   "dur": 3.6,
+   "html": "<div class='el pill bad' data-at='0' data-a='pop'><span class='ic'>!</span>ALERTA DO 13º</div><div class='el h1' data-at='0'>Carta contemplada <span class='hl' data-hl='0.1'>baratinha</span>?</div><div class='el p' data-at='1.3'><b>3 sinais de golpe</b> antes de fazer o PIX</div>"
+  },
+  {
+   "dur": 4.2,
+   "html": "<div class='el pill bad' data-at='0' data-a='pop'><span class='ic'>1</span>SINAL</div><div class='el h2' data-at='0.3'>Pedem <span class='g'>depósito</span> antes de qualquer contrato</div><div class='el p' data-at='1.5'>“Faz o PIX pra reservar a carta”</div>"
+  },
+  {
+   "dur": 4.4,
+   "html": "<div class='el pill bad' data-at='0' data-a='pop'><span class='ic'>2</span>SINAL</div><div class='el h2' data-at='0.3'>Prometem contemplação <span class='g'>garantida</span> ou “na hora”</div><div class='el p' data-at='1.6'>Ninguém pode prometer: é por <b>sorteio ou lance</b></div>"
+  },
+  {
+   "dur": 4.4,
+   "html": "<div class='el pill bad' data-at='0' data-a='pop'><span class='ic'>3</span>SINAL</div><div class='el h2' data-at='0.3'>Tudo só pelo WhatsApp, <span class='g'>sem administradora</span></div><div class='el p' data-at='1.6'>Confira no site do <b>Banco Central</b> se ela é autorizada</div>"
+  },
+  {
+   "dur": 4.0,
+   "html": "<div class='el kicker' data-at='0'>Recebeu uma oferta assim?</div><div class='el h1' data-at='0.3'>Me manda o print que eu <span class='hl' data-hl='0.9'>confiro com você</span></div><div class='el p' data-at='1.5'>De graça, sem compromisso</div>"
+  },
+  {
+   "dur": 4.4,
+   "html": "<img class='el mark' src='logo_mark.png' data-at='0' data-a='pop'><div class='el h2' data-at='0.2'>Manda pra quem tá procurando <span class='g'>carta contemplada</span></div><div class='el cta' data-at='0.7' data-a='pop' data-pulse>Comenta “ALERTA”</div><div class='el small' data-at='1.2'>Vagner · @consorciomelo · João Pinheiro e região</div>"
+  }
+ ]
+}
