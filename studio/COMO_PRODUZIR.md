@@ -143,3 +143,7 @@ Intenção estratégica → Gancho → Estrutura completa → Otimização pro a
 
 ## Tema confirmado pelo Vagner (05/12): substituição de garantia no Consórcio Magalu
 O Consórcio Magalu PERMITE substituir o bem dado em garantia, no mesmo padrão do Reel de referência (@dsc.investimentos.oficial, 278 curtidas / 283 compartilhamentos): a alienação passa do carro atual para o novo; o carro atual entra na loja como parte do pagamento e a carta de crédito cobre a diferença; não precisa quitar o consórcio para trocar. Sempre dizer "sujeito à aprovação da administradora, parcelas em dia e análise do novo bem". Reel 3D de 16/12: intenção = fazer quem tem carro alienado pelo consórcio (ou quer trocar todo ano) pedir simulação; gancho "Você pode trocar de carro SEM quitar o consórcio"; visual 3D escuro e limpo com destaques (carro velho → loja → carro novo, cadeado da alienação mudando de carro); legenda falada na tela; CTA "Comenta TROCA" + "manda pra quem gosta de trocar de carro". Roteiro próprio — não copiar texto do perfil de referência.
+
+
+## Reels de teste (decisão do Vagner em 15/12/2026)
+A partir de 16/12 os Reels diários saem como **Reel de teste** (trial_params graduation_strategy SS_PERFORMANCE): o Instagram mostra primeiro só para não seguidores e, se o vídeo for bem, compartilha com os seguidores. O Story continua saindo normalmente. Motivo: na semana 09-15/12 os Reels 2D ficaram com 8-17 de alcance (só seguidores).
