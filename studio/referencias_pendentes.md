@@ -4,3 +4,4 @@
 - https://www.instagram.com/reel/DfnBUFli3NX/
 - 11/12/2026 23h32: https://www.instagram.com/reel/Dgmz3a4yere/ (Reel, não analisado: Chrome desconectado)
 - 15/12/2026 23h53: https://www.instagram.com/p/Dgzo277Ak1_/ (carrossel, não analisado: Chrome desconectado)
+- 18/12/2026 08h09: https://www.instagram.com/p/DhEJbwDhO-q/ (carrossel 7+ slides, não analisado: Chrome desconectado)
