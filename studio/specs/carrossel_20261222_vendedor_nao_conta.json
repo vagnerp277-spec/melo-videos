@@ -1,0 +1,32 @@
+{
+ "slides": [
+  {
+   "photo": "fotos/vagner_notebook_close.jpg",
+   "pos": "center 15%",
+   "html": "<div class='kicker'>Transparência</div><div class='h1' style='font-size:86px'>6 coisas que o vendedor <span class='hlg'>não te conta</span> sobre consórcio</div><div class='p'>Eu conto. Arrasta 👉</div>"
+  },
+  {
+   "html": "<div class='big'>1</div><div class='h2'>Ninguém pode te prometer data</div><div class='p'>A contemplação é por <b class='g'>sorteio ou lance</b>, conforme as regras do grupo. Se prometeram “no 3º mês”, <b class='r'>desconfie</b>.</div>"
+  },
+  {
+   "html": "<div class='big'>2</div><div class='h2'>Pergunte o custo total, não só a parcela</div><div class='p'>Parcela baixinha pode esconder um prazo longo. Peça o <b class='g'>valor total do plano</b>, com todas as taxas, por escrito.</div>"
+  },
+  {
+   "html": "<div class='big'>3</div><div class='h2'>A parcela pode ser reajustada</div><div class='p'>Ela acompanha o valor do bem, pelo índice que está <b class='g'>no contrato</b>. Leia essa cláusula antes de assinar.</div>"
+  },
+  {
+   "html": "<div class='big'>4</div><div class='h2'>Lance embutido diminui o crédito na mão</div><div class='p'>Ele sai da própria carta. Ajuda a ser contemplado, mas você <b class='r'>leva menos</b> pra comprar o bem.</div><div class='card'><div class='p' style='font-size:38px'>Carta de R$ 100 mil<br>Embutido de 20%<br>= <b class='g'>R$ 80 mil</b> pra comprar</div><div class='small' style='margin-top:12px'>Exemplo ilustrativo. Percentual conforme as regras do grupo.</div></div>"
+  },
+  {
+   "html": "<div class='big'>5</div><div class='h2'>Desistiu? O dinheiro não volta na hora</div><div class='p'>A devolução segue as regras do contrato (em geral, quando a cota é sorteada ou no fim do grupo). <b class='g'>Escolha uma parcela que cabe com folga.</b></div>"
+  },
+  {
+   "html": "<div class='big'>6</div><div class='h2'>“Carta contemplada” vendida por fora pode ser golpe</div><div class='p'>Nunca faça PIX antes do contrato. Confira se a administradora é <b class='g'>autorizada pelo Banco Central</b>.</div>"
+  },
+  {
+   "photo": "fotos/vagner_mesa_sorrindo.jpg",
+   "pos": "center 10%",
+   "html": "<div class='h2' style='font-size:66px'>Qual desses você <span class='hlg'>não sabia</span>?</div><div><span class='cta'>Comenta o número 👇</span></div><div class='p' style='font-size:34px'>Salva pra conferir antes de assinar e manda pra quem vai fazer consórcio 🔁</div><div class='small'>Vagner · Especialista em Consórcio Magalu · (38) 98401-2546 · João Pinheiro e região<br>Conteúdo educativo. Contemplação por sorteio ou lance, conforme as regras do grupo.</div>"
+  }
+ ]
+}

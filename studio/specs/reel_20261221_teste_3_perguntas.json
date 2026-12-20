@@ -1,0 +1,38 @@
+{
+ "narracao": "Consórcio ou financiamento, qual é o certo pra você? Responde três perguntas comigo, e no final você descobre. Primeira, você precisa do bem nos próximos três meses? Segunda, você tem algum dinheiro guardado, nem que seja o décimo terceiro? Terceira, você consegue pagar uma parcela com folga por alguns anos? Olha só, se você disse sim na primeira, o financiamento resolve mais rápido, mas com juros. Agora, se foi não na primeira e sim nas outras duas, o consórcio é pra você, sem juros, e o dinheiro guardado pode virar lance. E aí, quantos sim você deu? Comenta aí, e comenta CONSÓRCIO que eu faço a conta com o seu valor.",
+ "disc": "Conteúdo educativo. Financiamento com juros conforme a instituição. Contemplação por sorteio ou lance, conforme as regras do grupo; o lance não garante a contemplação.",
+ "scenes": [
+  {
+   "dur": 3.6,
+   "html": "<div class='el pill good' data-at='-0.6' data-a='pop'><span class='ic'>?</span>TESTE DE 30 SEGUNDOS</div><div class='el h1' data-at='-0.6'>Consórcio ou <span class='hl' data-hl='-0.4'>financiamento?</span></div><div class='el p' data-at='0.5'><b>3 perguntas</b> e você descobre qual é o seu</div>"
+  },
+  {
+   "dur": 3.6,
+   "html": "<div class='el pill good' data-at='0' data-a='pop'><span class='ic'>1</span>PERGUNTA</div><div class='el h2' data-at='0.3'>Você precisa do bem nos <span class='g'>próximos 3 meses</span>?</div><div class='el p' data-at='1.5'>Responde de cabeça: <b>sim ou não</b></div>"
+  },
+  {
+   "dur": 3.6,
+   "html": "<div class='el pill good' data-at='0' data-a='pop'><span class='ic'>2</span>PERGUNTA</div><div class='el h2' data-at='0.3'>Tem algum <span class='g'>dinheiro guardado</span>?</div><div class='el p' data-at='1.5'>Nem que seja o <b>13º</b></div>"
+  },
+  {
+   "dur": 3.6,
+   "html": "<div class='el pill good' data-at='0' data-a='pop'><span class='ic'>3</span>PERGUNTA</div><div class='el h2' data-at='0.3'>A parcela cabe <span class='g'>com folga</span> por alguns anos?</div><div class='el p' data-at='1.5'>Sem apertar o mês</div>"
+  },
+  {
+   "dur": 4.4,
+   "html": "<div class='el pill bad' data-at='0' data-a='pop'><span class='ic'>!</span>SIM NA 1ª</div><div class='el h2' data-at='0.3'>Financiamento resolve <span class='g'>mais rápido</span>…</div><div class='el p' data-at='1.6'>…mas você paga <b>juros</b> o contrato inteiro</div>"
+  },
+  {
+   "dur": 4.8,
+   "html": "<div class='el pill good' data-at='0' data-a='pop'><span class='ic'>✓</span>NÃO NA 1ª + SIM NAS OUTRAS</div><div class='el h2' data-at='0.3'>O consórcio é <span class='g'>pra você</span></div><div class='el p' data-at='1.4'>Sem juros, e o dinheiro guardado <b>pode virar lance</b></div>"
+  },
+  {
+   "dur": 4.4,
+   "html": "<div class='el h2' data-at='0'>Quantos <span class='g'>SIM</span> você deu?</div><div class='el big' data-at='0.3' data-a='zoom' style='font-size:120px'>0, 1, 2 ou 3</div><div class='el p' data-at='1.0'>Responde aqui embaixo 👇</div>"
+  },
+  {
+   "dur": 4.2,
+   "html": "<img class='el mark' src='logo_mark.png' data-at='0' data-a='pop'><div class='el h2' data-at='0.2'>Quer a conta com o <span class='g'>seu valor</span>?</div><div class='el cta' data-at='0.7' data-a='pop' data-pulse>Comenta “CONSÓRCIO”</div><div class='el small' data-at='1.2'>Vagner · Especialista em Consórcio Magalu · João Pinheiro e região</div>"
+  }
+ ]
+}

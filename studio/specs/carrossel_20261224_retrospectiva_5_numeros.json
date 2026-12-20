@@ -1,0 +1,32 @@
+{
+ "slides": [
+  {
+   "photo": "fotos/vagner_notebook_loja.jpg",
+   "pos": "center 12%",
+   "html": "<div class='kicker'>Retrospectiva 2026</div><div class='h1' style='font-size:84px'>O ano do consórcio em <span class='hlg'>5 números</span></div><div class='p'>O nº 4 explica muita coisa 👉</div>"
+  },
+  {
+   "html": "<div class='big'>13,4 mi</div><div class='h2'>participantes ativos no consórcio</div><div class='p'>Em junho de 2026, <b class='g'>12,6% a mais</b> que um ano antes.</div><div class='small'>Fonte: ABAC, 1º semestre de 2026.</div>"
+  },
+  {
+   "html": "<div class='big'>+41,9%</div><div class='h2'>de novas adesões no consórcio de imóvel</div><div class='p'>Foi o segmento que mais cresceu no 1º semestre: <b class='g'>838 mil novas cotas</b>.</div><div class='small'>Fonte: ABAC, 1º semestre de 2026.</div>"
+  },
+  {
+   "html": "<div class='big'>1 em 3</div><div class='h2'>das motos vendidas: potencial de compra pelo consórcio</div><div class='p'>De janeiro a setembro, mais de <b class='g'>504 mil contemplações</b> de moto: potencial de compra de uma a cada três motos vendidas.</div><div class='small'>Fonte: ABAC, via AutoData (out/2026).</div>"
+  },
+  {
+   "html": "<div class='big'>13,75%</div><div class='h2'>de Selic no fim do ano</div><div class='p'>Juro alto deixa o financiamento caro. Por isso tanta gente trocou o <b class='r'>juro do banco</b> pelo <b class='g'>planejamento sem juros</b>.</div><div class='small'>Copom, 09/12/2026.</div>"
+  },
+  {
+   "html": "<div class='big'>890 mil</div><div class='h2'>contemplações só no 1º semestre</div><div class='p'>Gente recebendo a carta todo mês, <b class='g'>por sorteio ou lance</b>, conforme as regras de cada grupo.</div><div class='small'>Fonte: ABAC, 1º semestre de 2026.</div>"
+  },
+  {
+   "html": "<div class='kicker'>E pra você?</div><div class='h2'>2027 vai ser o ano de comprar com juros ou de planejar?</div><div class='p'>Quem começa em janeiro já participa das primeiras assembleias do ano.</div>"
+  },
+  {
+   "photo": "fotos/vagner_parede_madeira.jpg",
+   "pos": "center 8%",
+   "html": "<div class='h2' style='font-size:64px'>Qual número mais te <span class='hlg'>surpreendeu</span>?</div><div><span class='cta'>Comenta 2027 👇</span></div><div class='p' style='font-size:34px'>que eu te ajudo a montar o seu plano. Manda pra quem ainda acha que consórcio “não funciona” 🔁</div><div class='small'>Vagner · Especialista em Consórcio Magalu · (38) 98401-2546 · João Pinheiro e região<br>Contemplação por sorteio ou lance, conforme as regras do grupo.</div>"
+  }
+ ]
+}

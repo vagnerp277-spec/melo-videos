@@ -124,4 +124,20 @@ export const PROPS={
   for(let i=0;i<8;i++)g.add(box(.4,.22,.5,i%2?CREAM:GREEN,-1.4+i*.4,1.95,.75));
   g.add(box(1.6,.38,.1,GOLD,0,2.35,.66));g.add(box(1.0,1.0,.08,GLASS,-.8,.7,.66));g.add(box(.6,1.2,.08,WOOD,.85,.6,.66));
   const c=PROPS.carro();c.scale.setScalar(.33);c.position.set(-.8,.25,.95);g.add(c);return g},
+ // trator agrícola: rodas traseiras grandes, cabine com vidro, escapamento
+ trator:()=>{const g=G();g.add(box(1.9,.7,.9,GREEN,.25,.95,0));g.add(box(.9,.5,.85,GREEN,.95,1.25,0));
+  g.add(box(1.0,1.0,1.0,GLASS,-.35,1.85,0));g.add(box(1.15,.1,1.15,GREEN,-.35,2.4,0));g.add(box(.12,.12,.9,GOLD,1.42,.95,0));
+  g.add(cyl(.06,.06,.7,DARK,.9,1.75,.25,12));g.add(box(.35,.08,.95,DARK,-.35,1.35,0));
+  for(const z of[-.72,.72]){g.add(wheel(-.55,.75,z,.75));g.add(wheel(1.0,.42,z,.42))}return g},
+ // implemento: plantadeira com caixas de semente e discos
+ implemento:()=>{const g=G();g.add(box(3.0,.18,.5,DARK,0,.75,0));
+  for(const x of[-1.05,-.35,.35,1.05]){g.add(box(.5,.55,.5,GOLD,x,1.15,0));g.add(box(.52,.08,.52,GREEN,x,1.46,0));
+   const d=cyl(.28,.28,.06,DARK,x,.4,.0,24);d.rotation.x=Math.PI/2;g.add(d)}
+  g.add(box(.18,.18,1.3,GREEN,1.6,.8,.0));g.add(box(3.2,.12,.12,GREEN,0,.62,.3));return g},
+ // árvore de Natal com estrela e presentes
+ arvore_natal:()=>{const g=G();g.add(cyl(.18,.2,.5,WOOD,0,.25,0,16));const TREE=M(0x1f6b45,.6);
+  [[1.3,1.0,.8],[1.0,.9,1.45],[.7,.8,2.05]].forEach(([r,h,y])=>g.add(mesh(new THREE.ConeGeometry(r,h,32),TREE,0,y,0)));
+  const st=mesh(new THREE.OctahedronGeometry(.25),GOLD,0,2.6,0);g.add(st);
+  for(const[x,y,z]of[[-.6,1.0,.85],[.55,1.5,.6],[-.3,1.95,.45],[.85,.95,.35]])g.add(mesh(new THREE.SphereGeometry(.1,16,12),RED,x,y,z));
+  [[-1.0,.25,.9,.5,RED],[.95,.22,.95,.44,GOLD],[0,.2,1.2,.4,CREAM]].forEach(([x,y,z,s,m])=>{g.add(box(s,s,s,m,x,y,z));g.add(box(s+.02,.08,s*.3,GOLD,x,y+s*.51,z))});return g},
 };

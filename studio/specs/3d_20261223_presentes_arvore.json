@@ -1,0 +1,41 @@
+{
+ "segs": [
+  {
+   "obj": "arvore_natal",
+   "html": "<div class='kick'>Natal 2026</div><div class='h'>5 presentes que não cabem<br><b>embaixo da árvore</b></div>",
+   "fala": "Tem presente que não cabe embaixo da árvore. Olha cinco que dá pra começar a planejar agora, e o quinto é o que mais muda a vida."
+  },
+  {
+   "obj": "carro",
+   "html": "<div class='num'>1</div><div class='h'>O carro<br><b>da família</b></div>",
+   "fala": "Primeiro, o carro da família, pra parar de depender de carona."
+  },
+  {
+   "obj": "moto",
+   "html": "<div class='num'>2</div><div class='h'>A moto<br><b>pra trabalhar</b></div>",
+   "fala": "Segundo, a moto pra trabalhar, e economizar na passagem todo dia."
+  },
+  {
+   "obj": "aviao",
+   "html": "<div class='num'>3</div><div class='h'>A viagem que<br><b>vive ficando pra depois</b></div>",
+   "fala": "Terceiro, aquela viagem que vive ficando pro ano que vem."
+  },
+  {
+   "obj": "reforma",
+   "html": "<div class='num'>4</div><div class='h'>A reforma<br><b>da casa</b></div>",
+   "fala": "Quarto, a reforma da casa, aquele cômodo que tá esperando faz tempo."
+  },
+  {
+   "obj": "casa",
+   "html": "<div class='num'>5</div><div class='h'>A casa<br><b>no seu nome</b></div>",
+   "fala": "E quinto, a casa no seu nome, pra parar de pagar aluguel."
+  },
+  {
+   "obj": "sorteio",
+   "html": "<div class='h'>Qual desses é o<br><b>seu presente</b> de 2027?</div>",
+   "fala": "E aí, qual desses é o seu presente de dois mil e vinte e sete? Comenta o número, e manda pra quem você quer presentear.",
+   "cta": "Comenta o número",
+   "disc": "Consórcio é planejamento, sem juros. Uso da carta conforme as regras do grupo e análise de crédito. Contemplação por sorteio ou lance, conforme as regras do grupo."
+  }
+ ]
+}

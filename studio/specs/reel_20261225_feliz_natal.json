@@ -1,0 +1,22 @@
+{
+ "narracao": "Feliz Natal! Se você pudesse fazer um pedido só pra dois mil e vinte e sete, qual seria? Casa, carro ou viagem? Responde um, dois ou três aqui embaixo. Eu sou o Vagner, e em dois mil e vinte e sete eu tô aqui pra te ajudar a tirar esse pedido do papel. Um Natal abençoado pra você e pra sua família.",
+ "disc": "Consórcio é planejamento: a contemplação ocorre por sorteio ou lance, conforme as regras do grupo.",
+ "scenes": [
+  {
+   "dur": 3.4,
+   "html": "<div class='el pill good' data-at='-0.6' data-a='pop'><span class='ic'>🎄</span>FELIZ NATAL</div><div class='el h1' data-at='-0.6'>Um <span class='hl' data-hl='-0.4'>pedido só</span> pra 2027:</div><div class='el p' data-at='0.5'>qual seria o seu?</div>"
+  },
+  {
+   "dur": 4.4,
+   "html": "<div class='el h2' data-at='0'>Responde aqui embaixo 👇</div><div class='el p' data-at='0.5'>🏠 <b>1</b> · Casa</div><div class='el p' data-at='1.0'>🚗 <b>2</b> · Carro</div><div class='el p' data-at='1.5'>✈️ <b>3</b> · Viagem</div>"
+  },
+  {
+   "dur": 4.0,
+   "html": "<div class='el kicker' data-at='0'>Em 2027</div><div class='el h2' data-at='0.3'>Eu tô aqui pra te ajudar a <span class='g'>tirar do papel</span></div>"
+  },
+  {
+   "dur": 4.0,
+   "html": "<img class='el mark' src='logo_mark.png' data-at='0' data-a='pop'><div class='el h2' data-at='0.2'>Um Natal abençoado pra <span class='g'>sua família</span> 🎄</div><div class='el cta' data-at='0.7' data-a='pop' data-pulse>Comenta 1, 2 ou 3</div><div class='el small' data-at='1.2'>Vagner · Especialista em Consórcio Magalu · João Pinheiro e região</div>"
+  }
+ ]
+}

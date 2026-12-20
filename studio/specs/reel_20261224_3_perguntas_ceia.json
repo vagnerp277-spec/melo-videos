@@ -1,0 +1,30 @@
+{
+ "narracao": "Na ceia de Natal, todo mundo fala do ano que passou, mas quase ninguém faz essas três perguntas sobre o ano que vem. Primeira, qual é o sonho da família pra dois mil e vinte e sete? Casa, carro, viagem, escolhe um só. Segunda, quanto dá pra separar por mês sem apertar? Nem que seja pouquinho. E terceira, quem vai cuidar do plano? Porque sonho sem dono fica pra depois. Faz essas perguntas hoje à noite, e depois me conta o sonho que vocês escolheram. Feliz Natal, e comenta SONHO que eu te ajudo a montar o plano.",
+ "disc": "Conteúdo educativo. Consórcio é planejamento: a contemplação ocorre por sorteio ou lance, conforme as regras do grupo.",
+ "scenes": [
+  {
+   "dur": 3.8,
+   "html": "<div class='el pill good' data-at='-0.6' data-a='pop'><span class='ic'>🎄</span>HOJE NA CEIA</div><div class='el h1' data-at='-0.6'>Faz essas <span class='hl' data-hl='-0.4'>3 perguntas</span></div><div class='el p' data-at='0.5'>e 2027 começa <b>diferente</b> na sua casa</div>"
+  },
+  {
+   "dur": 4.6,
+   "html": "<div class='el pill good' data-at='0' data-a='pop'><span class='ic'>1</span>PERGUNTA</div><div class='el h2' data-at='0.3'>Qual é <span class='g'>o sonho</span> da família pra 2027?</div><div class='el p' data-at='1.6'>Casa, carro, viagem… <b>escolhe um só</b></div>"
+  },
+  {
+   "dur": 4.2,
+   "html": "<div class='el pill good' data-at='0' data-a='pop'><span class='ic'>2</span>PERGUNTA</div><div class='el h2' data-at='0.3'>Quanto dá pra separar <span class='g'>por mês</span>?</div><div class='el p' data-at='1.5'>Sem apertar. <b>Nem que seja pouco</b></div>"
+  },
+  {
+   "dur": 4.4,
+   "html": "<div class='el pill good' data-at='0' data-a='pop'><span class='ic'>3</span>PERGUNTA</div><div class='el h2' data-at='0.3'>Quem vai <span class='g'>cuidar do plano</span>?</div><div class='el p' data-at='1.5'>Sonho sem dono <b>fica pra depois</b></div>"
+  },
+  {
+   "dur": 3.8,
+   "html": "<div class='el kicker' data-at='0'>Depois me conta</div><div class='el h2' data-at='0.3'>Qual sonho vocês <span class='g'>escolheram</span>?</div><div class='el p' data-at='1.4'>Manda pra família antes da ceia 🔁</div>"
+  },
+  {
+   "dur": 4.4,
+   "html": "<img class='el mark' src='logo_mark.png' data-at='0' data-a='pop'><div class='el h2' data-at='0.2'>Feliz Natal! 🎄 Quer ajuda com <span class='g'>o plano</span>?</div><div class='el cta' data-at='0.7' data-a='pop' data-pulse>Comenta “SONHO”</div><div class='el small' data-at='1.2'>Vagner · Especialista em Consórcio Magalu · João Pinheiro e região</div>"
+  }
+ ]
+}

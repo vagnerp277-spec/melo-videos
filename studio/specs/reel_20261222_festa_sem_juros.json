@@ -1,0 +1,34 @@
+{
+ "narracao": "Seu casamento pode custar uns quarenta mil reais, e dá pra pagar sem juros. Presta atenção. Pouca gente sabe, mas existe consórcio de serviços, e a carta pode pagar a festa, o buffet, a decoração, e até a lua de mel. Exemplo ilustrativo, se o casamento é em dois mil e vinte e oito, você começa agora, paga a parcela todo mês, e concorre por sorteio ou lance. Contemplou, você paga os fornecedores com a carta. E olha que vale pra quinze anos e formatura também, hein. Manda pra quem tá noivo, e comenta FESTA que eu te mostro como planejar a sua.",
+ "disc": "Exemplo ilustrativo. Uso da carta de serviços conforme as regras do grupo e análise de crédito. Contemplação por sorteio ou lance, conforme as regras do grupo; não há data garantida.",
+ "scenes": [
+  {
+   "dur": 3.8,
+   "html": "<div class='el pill good' data-at='-0.6' data-a='pop'><span class='ic'>💍</span>CASAMENTO EM 2028?</div><div class='el h1' data-at='-0.6'>R$ 40 mil de festa <span class='hl' data-hl='-0.4'>sem juros</span></div><div class='el p' data-at='0.5'>Dá pra planejar começando <b>agora</b></div>"
+  },
+  {
+   "dur": 4.0,
+   "html": "<div class='el kicker' data-at='0'>Pouca gente sabe</div><div class='el h2' data-at='0.3'>Existe consórcio de <span class='g'>serviços</span></div><div class='el p' data-at='1.5'>A carta paga <b>serviço</b>, não só casa e carro</div>"
+  },
+  {
+   "dur": 4.4,
+   "html": "<div class='el h2' data-at='0'>O que a carta pode pagar:</div><div class='el p' data-at='0.6'>🍽️ <b>Buffet</b></div><div class='el p' data-at='1.2'>💐 <b>Decoração</b> e fotógrafo</div><div class='el p' data-at='1.8'>✈️ <b>Lua de mel</b></div>"
+  },
+  {
+   "dur": 4.6,
+   "html": "<div class='el pill good' data-at='0' data-a='pop'><span class='ic'>1</span>HOJE</div><div class='el h2' data-at='0.3'>Começa a parcela e <span class='g'>concorre todo mês</span></div><div class='el p' data-at='1.5'>Por <b>sorteio ou lance</b></div>"
+  },
+  {
+   "dur": 4.0,
+   "html": "<div class='el pill good' data-at='0' data-a='pop'><span class='ic'>2</span>CONTEMPLOU</div><div class='el h2' data-at='0.3'>Paga os fornecedores <span class='g'>com a carta</span></div><div class='el p' data-at='1.5'>Sem juros de empréstimo</div>"
+  },
+  {
+   "dur": 3.6,
+   "html": "<div class='el kicker' data-at='0'>E não é só casamento</div><div class='el big' data-at='0.3' data-a='zoom' style='font-size:96px'>15 anos · formatura</div><div class='el p' data-at='1.2'>Manda pra quem tá <b>noivo</b> 🔁</div>"
+  },
+  {
+   "dur": 4.2,
+   "html": "<img class='el mark' src='logo_mark.png' data-at='0' data-a='pop'><div class='el h2' data-at='0.2'>Quer planejar a <span class='g'>sua festa</span>?</div><div class='el cta' data-at='0.7' data-a='pop' data-pulse>Comenta “FESTA”</div><div class='el small' data-at='1.2'>Vagner · Especialista em Consórcio Magalu · João Pinheiro e região</div>"
+  }
+ ]
+}
