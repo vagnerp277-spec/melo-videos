@@ -17,3 +17,5 @@
 - DhEJbwDhO-q (@joicecamillo, estilo print de tweet, 7 slides): aluguel subiu 8,64% x inflação 4,82% (FipeZAP/InfoMoney 15/12) + conta R$ 2.500 -> R$ 31.878/ano. IDEIA: carrossel tweet com dados reais.
 - Dgzo277Ak1_ (@jonathamartins_consorcios, (38) 99907-0453 - CONCORRENTE DA REGIÃO, patrocinado): Natal de Grandes Conquistas Magalu, tabela 50/50 imóvel 219m 110k=390,05 ... 220k=780,10 e auto 99m 40k=290,76 ... 80k=581,51.
 - Dgmz3a4yere (@renatoferreirafreitas_, 729 curtidas, 73 coment., 622 envios): '10 cotas de R$ 100 mil, R$ 337 cada' estratégia de investimento com conta.
+
+- 22/12/2026 20h07: https://www.instagram.com/reel/DhQP0qqR0Q1/ (enviado pelo Vagner; Chrome desconectado, analisar quando ligar)
