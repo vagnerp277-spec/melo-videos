@@ -19,3 +19,7 @@
 - Dgmz3a4yere (@renatoferreirafreitas_, 729 curtidas, 73 coment., 622 envios): '10 cotas de R$ 100 mil, R$ 337 cada' estratégia de investimento com conta.
 
 - 22/12/2026 20h07: https://www.instagram.com/reel/DhQP0qqR0Q1/ (enviado pelo Vagner; Chrome desconectado, analisar quando ligar)
+
+## Analisadas em 23/12/2026 18h40
+- DhRE-IXGFV0 (ademicon.bridge, carrossel de Natal, 220 curtidas / 61 reposts, collab com 10+ consultores): 3 slides — Papai Noel puxando uma fita vermelha "O pedido é grande." → só a fita → casa com laço "Mas o consórcio dá conta." Ideia: história em 3 slides com virada na última; collab com vários consultores multiplica alcance.
+- DhQP0qqR0Q1 (pedrofarias.con, Reel "Retrospectiva do aluguel 2026"): cupom fiscal imprimindo os 12 aluguéis de R$ 3.000 + valorização, "total passa de R$ 65 mil"; formato "retrospectiva" (Nº1..Nº4) e depois "a de 2027"; CTA "comenta 2027"; rodapé com premissas e fontes (FipeZAP, IGP-M/FGV). Ideia forte para a virada do ano — fazer a nossa com valores de João Pinheiro e linguagem de reflexão (sem equiparar parcela a aluguel).
